@@ -1,140 +1,158 @@
 {
-  "generated_at": "2026-11-19T15:50:22.977Z",
+  "generated_at": "2026-11-23T18:20:14.716Z",
   "schedule": "Mon & Thu 07:00 Europe/London",
   "cloud": {
-    "partnerships": [],
-    "acquisitions": [],
+    "partnerships": [
+      {
+        "title": "Account Mapping and Planning now available in AWS Partner Central",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/account-mapping-and-planning/",
+        "source": "AWS What's New",
+        "published_at": "2026-11-20T21:00:00.000Z",
+        "excerpt": "AWS Partners can now use Account Mapping and Planning in AWS Partner Central to match their target accounts against AWS records and identify collaboration opportunities before an official opportunity exists. This new capability replaces traditional manual and spreadsheet-based account mapping methods. Partners can upload their target account lists using CSV files, APIs, or CRM integrations to automatically match accounts against AWS records across any country, including those without an existing ACE opportunity. The system allows Partners to enrich these matched accounts with AWS Marketplace propensity insights, solution-level purchase likelihood, and eligibility details for specific programmes such as the Partner Greenfield Program and the Partner-Led Sales Motion. These features enable organisations to effectively prioritise high-propensity and programme-eligible accounts for their go-to-market activities. Additionally, eligible Partners can request joint account planning with AWS sales teams for accounts marked as qualified to align on strategy earlier. Account planning is specifically available to Consulting Partners that are ACE-eligible, Premier tier, and managed by an AWS Partner Development Manager, as well as to ISVs that are ACE-eligible, enrolled in the SaaS Co-sell Benefit programme, and managed by a PDM. Account matching and enrichment are open to all ACE-eligible Partners through"
+      }
+    ],
+    "acquisitions": [
+      {
+        "title": "CrowdStrike to acquire Zscaler for $44 billion",
+        "link": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/",
+        "source": "TechCrunch",
+        "published_at": "2026-11-23T16:20:11.000Z",
+        "excerpt": "Cybersecurity giant CrowdStrike has agreed to acquire Zscaler in an all-stock transaction valued at $43.9 billion. Announced on Monday, the deal aims to create the largest single addressable market for cybersecurity and better position the combined firms for the artificial intelligence era. Zscaler, based in San Jose, California, provides cloud cybersecurity services and zero-trust technology to approximately 8,000 enterprise companies. This zero-trust technology requires employees to authenticate every time they access an internal system or resource, preventing hackers from stealing credentials to gain unrestricted network access. CrowdStrike specialises in securing endpoint devices such as computers, laptops and phones connected to corporate networks. Company executives stated that the acquisition will unite CrowdStrike's endpoint protection software with Zscaler's zero-trust platform to offer superior protection against data breaches. Furthermore, the leadership teams noted that the merger will assist customers in safely adopting artificial intelligence technologies. The acquisition remains subject to regulatory approval and is anticipated to close approximately one year from now."
+      }
+    ],
     "launches": [
       {
-        "title": "Another critical PHP security release has dropped",
-        "link": "https://www.theregister.com/patches/2026/11/18/another-critical-php-security-release-has-dropped/5310911",
+        "title": "AgentCore runtime instances are now generally available in the AWS GovCloud (US-West) Region",
+        "link": "https://aws.amazon.com/agentcore-runtime-instances-aws-govcloud-us",
+        "source": "AWS What's New",
+        "published_at": "2026-11-23T17:21:00.000Z",
+        "excerpt": "Amazon Bedrock AgentCore runtime instances have officially become generally available within the AWS GovCloud (US-West) Region. This new release allows developers and organisations to run their automated agents directly on Amazon EC2 instances located within their own private accounts. While customer accounts host the underlying compute resources, the AgentCore framework manages the operational lifecycle and execution environment of the agents. This architectural approach provides enhanced control over infrastructure while leveraging managed runtime capabilities. The deployment option is specifically designed to meet stringent security and compliance requirements typical of government workloads and sensitive industries operating in the GovCloud environment. Users can now provision these runtime instances immediately through standard AWS management tools and deployment pipelines configured for the US-West region. The expansion brings advanced generative artificial intelligence agent capabilities to public sector entities and regulated businesses requiring isolated cloud infrastructure. Further technical documentation, pricing details, and configuration guidelines are available through the official Amazon Web Services management console and developer portals."
+      },
+      {
+        "title": "Amazon CloudFront Announces HTTP/2 Support for Connections to Origins",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/01/amazon-cloudfront-http2-origins/",
+        "source": "AWS What's New",
+        "published_at": "2026-11-23T17:00:00.000Z",
+        "excerpt": "Amazon CloudFront now supports HTTP/2 connections to custom origins and VPC origins. HTTP/2 lets CloudFront send many requests over fewer connections to your origin. This means fewer connections and…"
+      },
+      {
+        "title": "Announcing metal size for Amazon EC2 G7 instances",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-g7-metal-size/",
+        "source": "AWS What's New",
+        "published_at": "2026-11-23T16:00:00.000Z",
+        "excerpt": "Today, AWS announces the general availability of the metal size for Amazon Elastic Compute Cloud (Amazon EC2) G7 instances, accelerated by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs. G7 instan…"
+      },
+      {
+        "title": "$1 of GPT-5.1 tokens finds new ways around China’s Great Firewall",
+        "link": "https://www.theregister.com/security/2026/11/23/1-of-gpt-51-tokens-finds-new-ways-around-chinas-great-firewall/5311532",
         "source": "The Register",
-        "published_at": "2026-11-18T22:38:12.000Z",
-        "excerpt": "At least one dangerous RCE bug gota fix on Thursday"
+        "published_at": "2026-11-23T00:23:31.000Z",
+        "excerpt": "PLUS: Lenovo's infra group finally makes big profit; Indonesia’s glaciers are gone; Australian bank releases its AI bug-finder; and more!"
       },
       {
-        "title": "Anthropic decides to go head-to-head with GTA VI release, schedules IPO for the same day",
-        "link": "https://www.theregister.com/ai-and-ml/2026/11/18/anthropic-decides-to-go-head-to-head-with-gta-vi-release-schedules-ipo-for-the-same-day/5310872",
-        "source": "The Register",
-        "published_at": "2026-11-18T21:40:09.000Z",
-        "excerpt": "We get it, Dario - you don't want people calling out sick to play"
-      },
-      {
-        "title": "Amazon OpenSearch Memory is now generally available",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-memory-generally-available/",
-        "source": "AWS What's New",
-        "published_at": "2026-11-18T21:09:00.000Z",
-        "excerpt": "Today, AWS announced the general availability of Amazon OpenSearch Memory, a new serverless capability in Amazon OpenSearch Service for adding persistent memory to AI agents. OpenSearch Memory stores…"
-      },
-      {
-        "title": "Amazon SageMaker AI now supports cross-Region inference routing",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-cross-region-routing/",
-        "source": "AWS What's New",
-        "published_at": "2026-11-18T20:00:00.000Z",
-        "excerpt": "Today, Amazon SageMaker AI announces cross-Region inference routing, which helps keep inference applications available when a region runs short of capacity by sending requests to endpoints deployed i…"
-      },
-      {
-        "title": "AWS announces ExtendDB 1.0",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-extenddb-1-0/",
-        "source": "AWS What's New",
-        "published_at": "2026-11-18T20:00:00.000Z",
-        "excerpt": "Today, Amazon Web Services (AWS) announced version 1.0 of ExtendDB, the first release of the open source Amazon DynamoDB-compatible adapter for production use. ExtendDB is fully compatible with the D…"
+        "title": "‘You Can See Everything’ has made more than $100M worldwide",
+        "link": "https://techcrunch.com/2026/11/22/you-can-see-everything-has-made-more-than-100m-worldwide/",
+        "source": "TechCrunch",
+        "published_at": "2026-11-22T21:42:48.000Z",
+        "excerpt": "The documentary film You Can See Everything, directed by Nathan Fielder and Lance Oppenheim, has achieved a significant box office milestone by grossing more than $100 million worldwide. The project, which focuses on Theranos founder Elizabeth Holmes, has generated $102.4 million globally to date. The vast majority of this revenue stems from domestic audiences, who have contributed $93.4 million to the overall total. The independent studio A24 produced the documentary on a reported budget of $7 million, making it a strong commercial success for the company. International rollouts are scheduled to begin over the coming months, with theatrical releases planned for"
       }
     ]
   },
   "geo": [
     {
-      "title": "Ukraine’s allies meet in Berlin with air defence, energy and financial support on the agenda – Europe live",
-      "link": "https://www.theguardian.com/world/live/2026/nov/19/russia-ukraine-war-coalition-of-the-willing-europe-latest-news-updates",
+      "title": "Jensen Huang reinstated as Nvidia CEO",
+      "link": "https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive",
       "source": "The Guardian – World",
-      "published_at": "2026-11-19T15:38:54.000Z",
-      "excerpt": "Ukrainian President Volodymyr Zelenskyy has arrived in Berlin to attend a meeting of the Coalition of the Willing. More than 40 international partners are represented at the gathering, which also includes members of the American presidential team. Kyiv’s primary focuses for the discussions are the reinforcement of its air defence systems, energy assistance, and financial backing. Additional topics on the agenda include the diplomatic track, future steps towards ending the conflict, and securing long-term safety guarantees. Zelenskyy stated that his administration is making every effort to ensure Europe is fully involved in the negotiation process to render the meetings productive. Alongside the main summit, the Ukrainian leader has scheduled a series of bilateral discussions with various European partners. These will include talks with German Chancellor Friedrich Merz. Furthermore, a dedicated format involving the American delegation and European national security advisers is planned for the visit.",
+      "published_at": "2026-11-23T17:27:33.000Z",
+      "excerpt": "Chipmaker reverses decision it made to remove chief executive after reports of affairs including with alleged Chinese spy Comment: Nvidia’s humiliated board should resign out of embarrassment Busines…",
       "also_covered_by": [
         "Al Jazeera English",
+        "Deutsche Welle – Top"
+      ],
+      "sources_count": 3
+    },
+    {
+      "title": "Why did COP31 climate talks collapse without a deal?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/why-did-cop31-climate-talks-collapse-without-a-deal?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published_at": "2026-11-23T16:38:30.000Z",
+      "excerpt": "The longest UN climate summit in history collapsed without a final deal in Turkiye, the first such failure in 17 years.",
+      "also_covered_by": [
+        "BBC World",
         "NPR – World"
       ],
       "sources_count": 3
     },
     {
-      "title": "Trump, Putin and Xi release 'peace declaration' after historic meeting",
-      "link": "https://www.bbc.co.uk/news/articles/c623j4ln97x7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published_at": "2026-11-19T15:23:34.000Z",
-      "excerpt": "US President Donald Trump, Russian President Vladimir Putin, and Chinese President Xi Jinping have issued a joint declaration of peace following their first-ever trilateral talks in Shenzhen, China. Held on the sidelines of the APEC summit, the ninety-minute meeting resulted in an agreement that nuclear war cannot be won and must never be fought, alongside plans to increase petroleum production and supply. The three leaders also stated their commitment to reforming the United Nations and agreed that institutions like the International Criminal Court must not abuse their jurisdiction. Ahead of the group discussion, Trump held separate bilateral meetings with Putin and Xi, greeting Putin as his friend and describing his relationship with Xi as very special. During the opening remarks, Xi emphasized that positive interaction among major powers is a mandatory requirement, while Putin highlighted a shared interest in ending the war in Ukraine and discussing food and energy security. Trump stated that the leaders have a special responsibility to maintain dialogue and reduce nuclear weapons, while also addressing efforts to prevent Iran from obtaining a nuclear weapon. Following the talks, Putin stated that Ukraine and Europe were not yet ready for compromises, while simultaneous drone attacks struck Kyiv. Putin also vowed retaliation for Ukrainian strikes on the Crimean bridge and insisted that realities on the ground in current conflicts must be accepted.",
+      "title": "Search continues for dozens missing after Indonesia candy factory fire",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/search-continues-for-dozens-missing-after-indonesia-candy-factory-fire?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published_at": "2026-11-23T12:23:19.000Z",
+      "excerpt": "Rescuers are searching for around 30 missing workers after a candy factory fire killed at least 24 people in Banten.",
+      "also_covered_by": [
+        "BBC World",
+        "The Guardian – World"
+      ],
+      "sources_count": 3
+    },
+    {
+      "title": "Gisèle Pelicot ‘deeply shocked’ after nude images used to promote book",
+      "link": "https://www.theguardian.com/world/2026/nov/23/gisele-pelicot-deeply-shocked-nude-images-book-france",
+      "source": "The Guardian – World",
+      "published_at": "2026-11-23T18:12:48.000Z",
+      "excerpt": "French woman says she will pursue legal action against publisher over use of photos taken by convicted husband Gisèle Pelicot has said she is “deeply shocked” that nude photographs of her had been us…",
       "also_covered_by": [
         "France 24 – English"
       ],
       "sources_count": 2
     },
     {
-      "title": "Top U.N. court rules Myanmar committed genocide against the Rohingya",
-      "link": "https://www.npr.org/2026/11/19/g-s1-154340/un-court-myanmar-genocide-rohingya",
-      "source": "NPR – World",
-      "published_at": "2026-11-19T12:29:41.000Z",
-      "excerpt": "The International Court of Justice found that Myanmar security forces \"acted with genocidal intent\" against the Rohingya during the 2017 military operations in the northern Rakhine State.",
+      "title": "Finland summons Russian ambassador after suspected airspace violation",
+      "link": "https://www.france24.com/en/europe/20261123-finland-summons-russian-ambassador-after-suspected-airspace-violation",
+      "source": "France 24 – English",
+      "published_at": "2026-11-23T16:50:41.000Z",
+      "excerpt": "Finland summoned the Russian ambassador on Monday following a suspected airspace violation by a Russian helicopter and a recent drone attack on a Russian cargo ship in the Gulf of Finland. The Finnish foreign ministry strongly condemned Russia's illegal war and its escalating strikes against civilian targets in Ukraine, stating solidarity with European partners and describing Moscow's actions as unacceptable. The diplomatic action follows an incident on Saturday in which the Russian cargo ship Sparta II was struck by a Ukrainian drone in international waters, sparking a fire and requiring the crew to be evacuated with one minor injury. Just hours after that",
       "also_covered_by": [
         "Deutsche Welle – Top"
-      ],
-      "sources_count": 2
-    },
-    {
-      "title": "Florida pastor found guilty over role in assassination of Haitian president",
-      "link": "https://www.bbc.co.uk/news/articles/cm702q0lg50po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published_at": "2026-11-19T11:44:57.000Z",
-      "excerpt": "Christian Emmanuel Sanon is convicted of involvement in the plot that resulted in the killing of Jovenel Moïse.",
-      "also_covered_by": [
-        "The Guardian – World"
-      ],
-      "sources_count": 2
-    },
-    {
-      "title": "Pakistani man sentenced to 27 years for Iran-backed plot to kill Trump",
-      "link": "https://www.bbc.co.uk/news/articles/cm15ezz8n394o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published_at": "2026-11-18T02:29:52.000Z",
-      "excerpt": "Asif Merchant was found guilty in March of trying to hire undercover FBI agents as hitmen to assassinate US officials, including the president.",
-      "also_covered_by": [
-        "The Guardian – World"
       ],
       "sources_count": 2
     }
   ],
   "invest": [
     {
-      "title": "Anthropic IPO could create thousands of multimillionaire employees",
-      "link": "https://www.cnbc.com/2026/11/19/anthropic-ipo-could-create-thousands-of-multimillionaire-employees.html",
+      "title": "‘This establishes a bottom’: Jensen Huang’s return seen as likely to stop market sell-off, for now",
+      "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html",
       "source": "CNBC – Top News",
-      "published_at": "2026-11-19T15:47:00.000Z",
-      "excerpt": "The average Anthropic employee could be worth over $40 million after the company's IPO today, according to SEC filings and investors."
+      "published_at": "2026-11-23T18:00:47.000Z",
+      "excerpt": "Major United States stock market averages surged on Monday following the reinstatement of Jensen Huang as the chief executive officer of Nvidia. The relief rally arrived after the Dow Jones Industrial Average, S&P 500 and Nasdaq Composite all ended the previous week in correction territory. The S&P 500 had tumbled more than nine percent between Huang's initial departure announcement on November twelfth and the close of trading on Friday. Wall Street experts suggested that the latest development could establish a temporary bottom and floor for the artificial intelligence trade and recent market weakness. Mark Gibbens of Gibbens Capital Management noted that Nvidia's vital role in financing the artificial intelligence buildout and supply chain provides a more stable overall"
     },
     {
-      "title": "Anthropic ‘to open up more than 20% higher at over $100 a share’ after blockbuster IPO – business live",
-      "link": "https://www.theguardian.com/business/live/2026/nov/19/anthropic-float-stock-market-nasdaq-raises-81bn-record-ipo-latest-news-updates",
-      "source": "The Guardian – Business",
-      "published_at": "2026-11-19T15:41:30.000Z",
-      "excerpt": "Rolling coverage of Anthropic’s IPO, and the latest economic and financial news Anthropic to begin public trading at $1.5tn valuation after largest ever IPO Outages, spies, and trillion-dollar IPOs:…"
-    },
-    {
-      "title": "‘Buyers are out for blood’ as housing market finally hits rock bottom",
-      "link": "https://www.marketwatch.com/story/buyers-are-out-for-blood-as-housing-market-finally-hits-rock-bottom-fa5093a6?mod=mw_rss_topstories",
+      "title": "Consumer stocks, seen as safe bet amid cracks in AI trade, are among the S&P 500’s biggest losers Monday",
+      "link": "https://www.marketwatch.com/story/consumer-stocks-seen-as-safe-bet-amid-cracks-in-ai-trade-are-among-the-s-p-500s-biggest-losers-monday-80cf8f81?mod=mw_rss_topstories",
       "source": "MarketWatch – Top Stories",
-      "published_at": "2026-11-19T15:38:00.000Z",
-      "excerpt": "The few buyers left in the market braving record-high home prices and 7% mortgage rates are starting to call the shots, real-estate agents say."
+      "published_at": "2026-11-23T17:54:00.000Z",
+      "excerpt": "Shares of Kroger and Tyson Foods are down, as Nvidia storms higher"
     },
     {
-      "title": "Traders in new market bet on big IPO pop for Anthropic",
-      "link": "https://www.cnbc.com/2026/11/19/traders-in-new-market-bet-on-big-ipo-pop-for-anthropic.html",
-      "source": "CNBC – Top News",
-      "published_at": "2026-11-19T15:23:33.000Z",
-      "excerpt": "Perpetual futures market sees big pop for Anthropic"
+      "title": "Nvidia shares surge 33% on Jensen Huang‘s return, adding $1tn to company’s value – business live",
+      "link": "https://www.theguardian.com/business/live/2026/nov/23/tech-sell-off-ai-stock-market-support-measures-deployed-south-korea-taiwan-china-ftse-nasdaq-latest-news-updates",
+      "source": "The Guardian – Business",
+      "published_at": "2026-11-23T17:47:00.000Z",
+      "excerpt": "Donald Trump hails Huang as a ‘great patriot and national treasure’ after his surprise reinstatement as Nvidia’s CEO US Politics Live: Trump says he spoke to Nvidia board directly about Jensen Huang…"
     },
     {
-      "title": "Anthropic IPO, AI wealth spawn a new, leaner kind of family office",
-      "link": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ai-wealth-spawn-a-new-leaner-kind-of-family-office.html",
-      "source": "CNBC – Top News",
-      "published_at": "2026-11-19T14:57:38.000Z",
-      "excerpt": "The upcoming Anthropic IPO is projected to create hundreds of centimillionaires and stimulate the establishment of various investment vehicles. Data from the private markets intelligence platform Altss suggests this wealth could generate 15 to 20 new single-family offices over the next three years. Additionally, around 70 households are expected to engage with multifamily offices or outsourced alternatives, alongside a rise in personal investment companies and venture funds. Legal and financial advisors report receiving enquiries from current and former employees and early investors regarding the establishment of their own firms. These newly wealthy professionals generally favour leaner operations that utilise technology and external consultants rather than large in-house teams. Experts note that Anthropic beneficiaries often skew younger than traditional family office principals and tend to focus on hands-on investing and building further wealth rather than preserving multi-generational assets. Because these clients may lack familiarity with a broad range of asset classes, advisors recommend relying on third-party specialists instead of building internal investment functions. Legal professionals highlight alternative models such as founder offices or starter family offices using family limited partnerships to provide tax benefits and flexibility without the high costs and complexity of traditional structures. Consultants also advise against overbuilding infrastructure prematurely, noting that IPO lockups and market volatility mean new fortunes can be unpredictable."
+      "title": "Nvidia shares up nearly 33% and tech stocks rally after Jensen Huang returns",
+      "link": "https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC – Business",
+      "published_at": "2026-11-23T17:42:37.000Z",
+      "excerpt": "Nvidia shares surged by nearly 33 percent by midday following the shock reinstatement of Jensen Huang as chief executive with immediate effect. Huang's return comes less than two weeks after he resigned following his admission of an affair with a woman alleged to be a Chinese spy, a period during which the chipmaker's shares fell significantly. The announcement helped boost Nvidia's market value by about one trillion dollars and lifted broader stock markets, with the Nasdaq rising by nearly seven percent. Other major technology firms also experienced gains, including Amazon up by nearly four percent, Microsoft up by nearly three percent, and Apple up by less than two percent. Rival chipmakers also saw large increases, with Micron Technology jumping 19 percent and Intel climbing nearly 13 percent. Despite the latest surge, Nvidia's share price remains about 21 percent lower than it was a month ago, following a sharp drop on 4 November over fears of tougher artificial intelligence regulation and an additional 13.7 percent fall on Friday amid a wider market slump and reports of an unconfirmed SEC investigation. Nvidia's board of directors voted unanimously to reinstate the co-founder following"
+    },
+    {
+      "title": "The return of Jensen Huang has saved the U.S. stock market — for now. Why the rebound may not last.",
+      "link": "https://www.marketwatch.com/story/the-return-of-jensen-huang-has-saved-the-u-s-stock-market-for-now-why-the-rebound-may-not-last-f72656ce?mod=mw_rss_topstories",
+      "source": "MarketWatch – Top Stories",
+      "published_at": "2026-11-23T16:44:00.000Z",
+      "excerpt": "Investors still have plenty of other problems to worry about."
     }
   ]
 }

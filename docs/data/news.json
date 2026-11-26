@@ -1,158 +1,148 @@
 {
-  "generated_at": "2026-11-23T18:20:14.716Z",
+  "generated_at": "2026-11-26T16:59:40.159Z",
   "schedule": "Mon & Thu 07:00 Europe/London",
   "cloud": {
     "partnerships": [
+      {
+        "title": "Stale links on UK public sector websites direct visitors to gambling dens",
+        "link": "https://www.theregister.com/public-sector/2026/11/26/stale-links-on-uk-public-sector-websites-direct-visitors-to-gambling-dens/5312049",
+        "source": "The Register",
+        "published_at": "2026-11-26T13:15:00.000Z",
+        "excerpt": "Research by digital consultancy Digital Royalty has revealed that outdated links on UK public sector websites are inadvertently directing visitors to online gambling promotions. The investigation identified 93 such links across 79 pages belonging to 26 different public bodies. These broken links originated from defunct local enterprise partnerships, which were established in 2010 to promote economic growth before central government funding ceased and their core functions were transferred to local authorities. The consultancy discovered the issue after noticing that a link on Surrey County Council's website led to a former enterprise partnership address that now displays casino content. Further investigation uncovered problematic links on websites run by organizations including the Department for Digital, Culture, Media and Sport, Hull City Council, Parliament, and the Local Government Association. Several of these redirected users to platforms advertising casinos operating outside the GamStop self-exclusion scheme. In one instance, a Parliament website footnote and a Hull City Council page both featured links routing visitors to non-GamStop casino sites. Meanwhile, a link on the Local Government Association website initially appeared legitimate before revealing crypto casino promotions, though this has since been removed. Digital Royalty examined former web addresses for roughly 70 enterprise partnerships and growth hubs, identifying about 3,000 incoming public sector links, though the majority merely led to outdated material rather than gambling content. All affected organizations have been contacted for comment regarding the findings."
+      },
       {
         "title": "Account Mapping and Planning now available in AWS Partner Central",
         "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/account-mapping-and-planning/",
         "source": "AWS What's New",
         "published_at": "2026-11-20T21:00:00.000Z",
-        "excerpt": "AWS Partners can now use Account Mapping and Planning in AWS Partner Central to match their target accounts against AWS records and identify collaboration opportunities before an official opportunity exists. This new capability replaces traditional manual and spreadsheet-based account mapping methods. Partners can upload their target account lists using CSV files, APIs, or CRM integrations to automatically match accounts against AWS records across any country, including those without an existing ACE opportunity. The system allows Partners to enrich these matched accounts with AWS Marketplace propensity insights, solution-level purchase likelihood, and eligibility details for specific programmes such as the Partner Greenfield Program and the Partner-Led Sales Motion. These features enable organisations to effectively prioritise high-propensity and programme-eligible accounts for their go-to-market activities. Additionally, eligible Partners can request joint account planning with AWS sales teams for accounts marked as qualified to align on strategy earlier. Account planning is specifically available to Consulting Partners that are ACE-eligible, Premier tier, and managed by an AWS Partner Development Manager, as well as to ISVs that are ACE-eligible, enrolled in the SaaS Co-sell Benefit programme, and managed by a PDM. Account matching and enrichment are open to all ACE-eligible Partners through"
+        "excerpt": "Amazon Web Services has introduced Account Mapping and Planning within AWS Partner Central to allow partners to align their target accounts with AWS records. This new feature replaces traditional manual, spreadsheet-based methods by enabling partners to upload target account lists via CSV files, application programming interfaces, or customer relationship management integrations. Once uploaded, the accounts are automatically matched against AWS records for any country, including those without existing AWS Customer Engagement opportunities. Partners can further enrich these matched accounts using AWS Marketplace propensity insights, solution-level purchase likelihood, and eligibility data for specific initiatives such as the Partner Greenfield Program and the Partner-Led Sales Motion. This functionality assists partners in prioritising high-propensity and program-eligible accounts for their go-to-market activities. Additionally, eligible consulting and independent software vendor partners can request joint account planning with AWS sales teams for accounts marked as qualified. Account matching and enrichment features are accessible to all Amazon Customer Engagement-eligible partners through the Sell tab in the AWS Partner Central console, application programming interfaces, software development kits, the Partner Central Model Context Protocol server, or integrated customer relationship management systems."
       }
     ],
-    "acquisitions": [
-      {
-        "title": "CrowdStrike to acquire Zscaler for $44 billion",
-        "link": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/",
-        "source": "TechCrunch",
-        "published_at": "2026-11-23T16:20:11.000Z",
-        "excerpt": "Cybersecurity giant CrowdStrike has agreed to acquire Zscaler in an all-stock transaction valued at $43.9 billion. Announced on Monday, the deal aims to create the largest single addressable market for cybersecurity and better position the combined firms for the artificial intelligence era. Zscaler, based in San Jose, California, provides cloud cybersecurity services and zero-trust technology to approximately 8,000 enterprise companies. This zero-trust technology requires employees to authenticate every time they access an internal system or resource, preventing hackers from stealing credentials to gain unrestricted network access. CrowdStrike specialises in securing endpoint devices such as computers, laptops and phones connected to corporate networks. Company executives stated that the acquisition will unite CrowdStrike's endpoint protection software with Zscaler's zero-trust platform to offer superior protection against data breaches. Furthermore, the leadership teams noted that the merger will assist customers in safely adopting artificial intelligence technologies. The acquisition remains subject to regulatory approval and is anticipated to close approximately one year from now."
-      }
-    ],
+    "acquisitions": [],
     "launches": [
       {
-        "title": "AgentCore runtime instances are now generally available in the AWS GovCloud (US-West) Region",
-        "link": "https://aws.amazon.com/agentcore-runtime-instances-aws-govcloud-us",
-        "source": "AWS What's New",
-        "published_at": "2026-11-23T17:21:00.000Z",
-        "excerpt": "Amazon Bedrock AgentCore runtime instances have officially become generally available within the AWS GovCloud (US-West) Region. This new release allows developers and organisations to run their automated agents directly on Amazon EC2 instances located within their own private accounts. While customer accounts host the underlying compute resources, the AgentCore framework manages the operational lifecycle and execution environment of the agents. This architectural approach provides enhanced control over infrastructure while leveraging managed runtime capabilities. The deployment option is specifically designed to meet stringent security and compliance requirements typical of government workloads and sensitive industries operating in the GovCloud environment. Users can now provision these runtime instances immediately through standard AWS management tools and deployment pipelines configured for the US-West region. The expansion brings advanced generative artificial intelligence agent capabilities to public sector entities and regulated businesses requiring isolated cloud infrastructure. Further technical documentation, pricing details, and configuration guidelines are available through the official Amazon Web Services management console and developer portals."
-      },
-      {
-        "title": "Amazon CloudFront Announces HTTP/2 Support for Connections to Origins",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/01/amazon-cloudfront-http2-origins/",
-        "source": "AWS What's New",
-        "published_at": "2026-11-23T17:00:00.000Z",
-        "excerpt": "Amazon CloudFront now supports HTTP/2 connections to custom origins and VPC origins. HTTP/2 lets CloudFront send many requests over fewer connections to your origin. This means fewer connections and…"
-      },
-      {
-        "title": "Announcing metal size for Amazon EC2 G7 instances",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-g7-metal-size/",
-        "source": "AWS What's New",
-        "published_at": "2026-11-23T16:00:00.000Z",
-        "excerpt": "Today, AWS announces the general availability of the metal size for Amazon Elastic Compute Cloud (Amazon EC2) G7 instances, accelerated by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs. G7 instan…"
-      },
-      {
-        "title": "$1 of GPT-5.1 tokens finds new ways around China’s Great Firewall",
-        "link": "https://www.theregister.com/security/2026/11/23/1-of-gpt-51-tokens-finds-new-ways-around-chinas-great-firewall/5311532",
-        "source": "The Register",
-        "published_at": "2026-11-23T00:23:31.000Z",
-        "excerpt": "PLUS: Lenovo's infra group finally makes big profit; Indonesia’s glaciers are gone; Australian bank releases its AI bug-finder; and more!"
-      },
-      {
-        "title": "‘You Can See Everything’ has made more than $100M worldwide",
-        "link": "https://techcrunch.com/2026/11/22/you-can-see-everything-has-made-more-than-100m-worldwide/",
+        "title": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a virtue",
+        "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
         "source": "TechCrunch",
-        "published_at": "2026-11-22T21:42:48.000Z",
-        "excerpt": "The documentary film You Can See Everything, directed by Nathan Fielder and Lance Oppenheim, has achieved a significant box office milestone by grossing more than $100 million worldwide. The project, which focuses on Theranos founder Elizabeth Holmes, has generated $102.4 million globally to date. The vast majority of this revenue stems from domestic audiences, who have contributed $93.4 million to the overall total. The independent studio A24 produced the documentary on a reported budget of $7 million, making it a strong commercial success for the company. International rollouts are scheduled to begin over the coming months, with theatrical releases planned for"
+        "published_at": "2026-11-26T16:00:00.000Z",
+        "excerpt": "Rockstar Games has released Grand Theft Auto VI after a thirteen-year wait, achieving the highest-rated game launch in Metacritic history and generating 3.79 billion dollars in revenue on its first day. The crime-adventure title was created entirely without generative AI, involving around 5,000 people who spent over a decade crafting every detail, including 30,000 non-playable characters with unique appearances and personalities. Industry figures suggest this release may represent the final major game of its kind developed through traditional, human-led methods. The launch coincided with Anthropic holding an 81.3 billion dollar initial public offering as the first major artificial intelligence lab to go public. While the artificial intelligence sector prioritises automation and efficiency to eliminate time spent on fruitless ideas, Grand Theft Auto VI highlights the value of human inefficiency, experimentation, and extensive deletion in the creative process. The game offers a sprawling open world that encourages players to take their time exploring detailed environments rather than relying on procedural generation or prompt-based tools. Although tech executives like Mark Zuckerberg and Elon Musk envision a future where artificial intelligence generates personalized video games and content, Rockstar’s latest title demonstrates the enduring appeal of human-crafted artistry."
+      },
+      {
+        "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+        "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+        "source": "The Verge",
+        "published_at": "2026-11-26T09:54:40.000Z",
+        "excerpt": "A bipartisan coalition of 42 state attorneys general is attempting to prevent Character.AI from selling user data during its Chapter 11 bankruptcy proceedings. The officials accuse the company of planning to auction off the private chat histories of more than 21 million United States accounts, including over 2.1 million registered to minors, without adequate safeguards for the individuals involved. Character.AI filed for bankruptcy in October following several years of legal challenges and scandals. Disney subsequently acquired some of the firm's assets and hired its chief executive officer alongside a portion of its technical team. The attorneys general argue that the proposed data sale lacks protections for users, such as requirements for the buyer to honour existing privacy policies or opportunities for individuals to delete their information. Furthermore, the plan contains no inherent limits regarding what a subsequent purchaser might do with the collected data. The situation is compounded by concerns over the background of the initial bidder, which was established recently with a limited paper trail and no listed parent company or investors. Additionally, several states have passed legislation regulating chatbots that are scheduled to take effect on the first of January 2027, which Character.AI could potentially violate."
+      },
+      {
+        "title": "Google search alternative Kagi launches Gmail rival",
+        "link": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
+        "source": "Ars Technica",
+        "published_at": "2026-11-25T20:57:09.000Z",
+        "excerpt": "Palo Alto-based software company Kagi has launched a paid email service and calendar, mirroring the privacy and customisation claims of its subscription search engine. Currently available in a minimalist web-only public beta, Kagi Mail features keyboard-driven navigation, an ad-free experience, unlimited aliases, 50GB of storage, and rule-based filtering. The service also includes optional, off-by-default AI features that assist with searching email history, re-labelling, and setting up filters. Native Android and iOS applications are scheduled for release in the fourth quarter of next year, while a contacts address book is planned for the first quarter of 2027. Kagi Mail is not included in the standard $5 or $10 per month search plans, but is bundled into the $25 per month Kagi Ultimate subscription. Standalone pricing for the email service is set at $9 per month or $99 per year, accompanied by a 60-day trial period. The company positions its paid products as an alternative to ad-driven business models where users are treated as the product. The service enters a market with existing competitors such as Proton Mail and Tuta, and early evaluations suggest that further refinement is needed to compete with established platforms like Gmail."
+      },
+      {
+        "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+        "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+        "source": "TechCrunch",
+        "published_at": "2026-11-25T20:03:27.000Z",
+        "excerpt": "OpenAI has begun rolling out a unified Chat and Work experience in ChatGPT to a small group of Pro subscribers. The update, announced earlier via email and confirmed by product lead Thibault Sottiaux on social media, introduces a shared usage meter across the platform. While an OpenAI spokesperson stated that most users will not experience more frequent usage resets, a small fraction of heavy users may reach their limits sooner. This change has generated concern among some subscribers on social media and community forums, who worry the merger will reduce their access to advanced reasoning models despite paying the same subscription fees. Under the new system, conversations using the Instant model remain unlimited and do not count toward the shared allowance, and users can continue utilizing Instant after exhausting their main limits. OpenAI plans to expand the shared usage limits more widely to subscribers in December, according to its support page. The adjustment follows a similar move by rival company Anthropic, which combined its chat service Claude and work-focused Cowork under a single interface in September. Artificial intelligence companies are currently navigating increasing infrastructure costs and high demand for advanced models that strain computing resources. Combining conversational and work tools into one interface is also designed to simplify the user experience by enabling transitions between chats and complex tasks without requiring tab switching."
+      },
+      {
+        "title": "AWS Lambda now supports orchestrating MicroVMs with Lambda durable functions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/",
+        "source": "AWS What's New",
+        "published_at": "2026-11-25T20:00:00.000Z",
+        "excerpt": "Amazon Web Services has announced a developer preview of a new extension that enables the orchestration of Lambda MicroVMs using Lambda durable functions. This extension introduces durable operations designed to run workloads on MicroVMs and manage their full lifecycle. Developers can utilise these new operations for constructing software factories, operating security scanners, and orchestrating continuous integration and continuous deployment pipelines that execute untrusted or agent-generated code within isolated sandboxes. Lambda durable functions allow the creation of resilient, multi-step applications and artificial intelligence workflows capable of running for up to one year, featuring integrated checkpointing and automatic retries. Meanwhile, Lambda MicroVMs offer a serverless compute primitive that delivers virtual machine-level isolation, near-instantaneous launching and resuming, and state preservation for user or artificial intelligence-generated code. This launch permits users to execute individual tasks inside a MicroVM or initiate a MicroVM session where multiple tasks share identical files and memory. The durable function oversees the MicroVM lifecycle by executing each task as a durable operation, which involves checkpointing progress, retrying failed tasks, and refreshing MicroVM tokens when necessary. Furthermore, a single durable function can coordinate multiple MicroVMs in parallel and be triggered by event sources like Amazon SQS or Amazon EventBridge. An optional worker library can also be operated within the MicroVM image to receive tasks, transmit heartbeats, and report results. The MicroVM extension is currently accessible as a developer preview for the AWS Durable Execution SDK in TypeScript and Python, though AWS advises against using these preview features for production workloads due to potential changes."
       }
     ]
   },
   "geo": [
     {
-      "title": "Jensen Huang reinstated as Nvidia CEO",
-      "link": "https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive",
-      "source": "The Guardian – World",
-      "published_at": "2026-11-23T17:27:33.000Z",
-      "excerpt": "Chipmaker reverses decision it made to remove chief executive after reports of affairs including with alleged Chinese spy Comment: Nvidia’s humiliated board should resign out of embarrassment Busines…",
+      "title": "Two dead after Iranian drone attack on Kuwait",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/two-dead-after-iranian-drone-attack-on-kuwait?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published_at": "2026-11-26T15:55:15.000Z",
+      "excerpt": "Two Italian workers have been killed and four other people injured following an Iranian drone attack that targeted a vital site in Kuwait. The casualty figures and details of the incident were confirmed by the Kuwaiti military. During the assault, Kuwaiti armed forces successfully intercepted several other drones launched as part of the aerial attack. The strike marks a significant escalation in the region, drawing immediate attention from international observers and news agencies. Al Jazeera journalist Zein Basravi provided the latest updates on the unfolding security situation from the ground. Further details regarding the specific location of the vital site and the identities of the casualties have not yet been officially released by authorities. Security forces remain on high alert following the successful interception of the additional incoming projectiles. Investigations into the precise trajectory and origin of the drones are currently underway by military officials. The incident highlights ongoing tensions and the persistent threat of drone warfare affecting critical infrastructure and foreign nationals within the region. Diplomatic and government channels are expected to respond as more comprehensive information becomes available regarding the attack.",
       "also_covered_by": [
-        "Al Jazeera English",
         "Deutsche Welle – Top"
-      ],
-      "sources_count": 3
-    },
-    {
-      "title": "Why did COP31 climate talks collapse without a deal?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/why-did-cop31-climate-talks-collapse-without-a-deal?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published_at": "2026-11-23T16:38:30.000Z",
-      "excerpt": "The longest UN climate summit in history collapsed without a final deal in Turkiye, the first such failure in 17 years.",
-      "also_covered_by": [
-        "BBC World",
-        "NPR – World"
-      ],
-      "sources_count": 3
-    },
-    {
-      "title": "Search continues for dozens missing after Indonesia candy factory fire",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/search-continues-for-dozens-missing-after-indonesia-candy-factory-fire?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published_at": "2026-11-23T12:23:19.000Z",
-      "excerpt": "Rescuers are searching for around 30 missing workers after a candy factory fire killed at least 24 people in Banten.",
-      "also_covered_by": [
-        "BBC World",
-        "The Guardian – World"
-      ],
-      "sources_count": 3
-    },
-    {
-      "title": "Gisèle Pelicot ‘deeply shocked’ after nude images used to promote book",
-      "link": "https://www.theguardian.com/world/2026/nov/23/gisele-pelicot-deeply-shocked-nude-images-book-france",
-      "source": "The Guardian – World",
-      "published_at": "2026-11-23T18:12:48.000Z",
-      "excerpt": "French woman says she will pursue legal action against publisher over use of photos taken by convicted husband Gisèle Pelicot has said she is “deeply shocked” that nude photographs of her had been us…",
-      "also_covered_by": [
-        "France 24 – English"
       ],
       "sources_count": 2
     },
     {
-      "title": "Finland summons Russian ambassador after suspected airspace violation",
-      "link": "https://www.france24.com/en/europe/20261123-finland-summons-russian-ambassador-after-suspected-airspace-violation",
+      "title": "Egypt: 31 people killed in Cairo after fuel truck overturns",
+      "link": "https://www.france24.com/en/video/20261126-egypt-31-people-killed-in-cairo-after-fuel-truck-overturns",
       "source": "France 24 – English",
-      "published_at": "2026-11-23T16:50:41.000Z",
-      "excerpt": "Finland summoned the Russian ambassador on Monday following a suspected airspace violation by a Russian helicopter and a recent drone attack on a Russian cargo ship in the Gulf of Finland. The Finnish foreign ministry strongly condemned Russia's illegal war and its escalating strikes against civilian targets in Ukraine, stating solidarity with European partners and describing Moscow's actions as unacceptable. The diplomatic action follows an incident on Saturday in which the Russian cargo ship Sparta II was struck by a Ukrainian drone in international waters, sparking a fire and requiring the crew to be evacuated with one minor injury. Just hours after that",
+      "published_at": "2026-11-26T11:28:29.000Z",
+      "excerpt": "A fire broke out on a busy highway in Egypt’s capital, Cairo, on Wednesday, killing at least 31 people after a fuel truck reportedly overturned. The suspected driver was arrested on Thursday, accordi…",
       "also_covered_by": [
-        "Deutsche Welle – Top"
+        "BBC World"
       ],
       "sources_count": 2
+    },
+    {
+      "title": "Trump says he urged Putin to 'pull back' military aggression in Europe",
+      "link": "https://www.dw.com/en/trump-says-he-urged-putin-to-pull-back-military-aggression-in-europe/a-80067722?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle – Top",
+      "published_at": "2026-11-26T16:54:00.000Z",
+      "excerpt": "US President Donald Trump stated on Thursday that he urged Russian President Vladimir Putin to cease military aggression in European territories during their recent talks in China, expressing hope that a swift agreement could be reached between Russia and Ukraine. Writing on his Truth Social network, Trump did not specify which particular European regions he referenced during the conversation, though Poland recently accused Russia of deliberately violating its airspace. Trump noted that he believes there is a strong possibility of a peace deal, while characterising the ongoing conflict as a complete bloodbath that is killing thousands of people each month. The social media post followed a meeting in Florida with NATO Secretary General Mark Rutte, after which the two leaders issued a joint statement urging Russia not to expand the war. The recent comments mark a change in tone from Trump, who had previously greeted Putin cordially and referred to him as a friend during their meeting in China. The apparent warmth between the two leaders had raised concerns among Ukraine and other European nations that the US president might favour Moscow. Despite the diplomatic discussions, the conflict continues with ongoing attacks from both sides, including a recent drone strike that caused serious damage to an oil refinery in Russia's Krasnodar region. Meanwhile, Ukrainian President Volodymyr Zelenskyy reported that Russia launched numerous ballistic missiles and drones overnight, disrupting electricity in six regions while allegedly preparing for further large-scale strikes on energy infrastructure and essential services.",
+      "also_covered_by": [],
+      "sources_count": 1
+    },
+    {
+      "title": "How a teen’s death raises questions about Colombia’s security crackdown",
+      "link": "https://www.aljazeera.com/news/longform/2026/11/26/how-a-teens-death-raises-questions-about-colombias-security-crackdown?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published_at": "2026-11-26T16:49:59.000Z",
+      "excerpt": "Colombian authorities conducted a police raid in September targeting members of the Conquering Self-Defence Forces of the Sierra Nevada in the northern mountains. President Abelardo de la Espriella praised the operation, which reportedly resulted in the deaths of seven alleged paramilitary fighters and three arrests. Among the dead was 18-year-old Ricardo Martinez, an unarmed civilian working as a day labourer at the ranch. His mother and local human rights groups have alleged that Martinez was killed by police and falsely presented as an armed combatant. The incident has sparked widespread concerns over a potential resurgence of the historical false positives scandal involving extrajudicial killings by state agents. Politicians and civil society organisations have criticised the administration's aggressive security strategy and military-focused approach to armed groups. The Defence Ministry has not publicly detailed the specifics of the operation, while the case has been referred to the military justice system. Human rights experts warn that the pressure on security forces to produce quick results during operations significantly increases the risk of civilian casualties. Martinez's family continues to seek formal answers regarding the circumstances of his death and the use of lethal force.",
+      "also_covered_by": [],
+      "sources_count": 1
+    },
+    {
+      "title": "Mandelson tried to influence Starmer’s cabinet reshuffle, new documents reveal – UK politics live",
+      "link": "https://www.theguardian.com/politics/live/2026/nov/26/uk-eu-food-deal-farage-penalty-compensation-reform-net-migration-latest-news-updates",
+      "source": "The Guardian – World",
+      "published_at": "2026-11-26T16:45:25.000Z",
+      "excerpt": "In a WhatsApp exchange Mandelson told Starmer’s chief of staff at the time, Morgan McSweeney, to ‘solve your Darren issue’ – referring to Darren Jones The Liberal Democrats are saying the UK needs a…",
+      "also_covered_by": [],
+      "sources_count": 1
     }
   ],
   "invest": [
     {
-      "title": "‘This establishes a bottom’: Jensen Huang’s return seen as likely to stop market sell-off, for now",
-      "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html",
+      "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
+      "link": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
       "source": "CNBC – Top News",
-      "published_at": "2026-11-23T18:00:47.000Z",
-      "excerpt": "Major United States stock market averages surged on Monday following the reinstatement of Jensen Huang as the chief executive officer of Nvidia. The relief rally arrived after the Dow Jones Industrial Average, S&P 500 and Nasdaq Composite all ended the previous week in correction territory. The S&P 500 had tumbled more than nine percent between Huang's initial departure announcement on November twelfth and the close of trading on Friday. Wall Street experts suggested that the latest development could establish a temporary bottom and floor for the artificial intelligence trade and recent market weakness. Mark Gibbens of Gibbens Capital Management noted that Nvidia's vital role in financing the artificial intelligence buildout and supply chain provides a more stable overall"
+      "published_at": "2026-11-26T15:28:26.000Z",
+      "excerpt": "Pablo Hernández de Cos is set to succeed Christine Lagarde as president of the European Central Bank next year following backing from euro zone leaders at the European Council Summit. The fifty-five-year-old Spanish economist and career central banker still requires a formal appointment after consultation with the European Parliament and the European Central Bank Governing Council. De Cos secured the nomination after closed-door negotiations and political wrangling that followed the Netherlands agreeing to back Klaas Knot, who was the only other candidate. Analysts describe de Cos as a pragmatist with deep monetary policy experience who previously served as governor of the Bank of Spain and general manager of the Bank for International Settlements. The leadership transition also involves other key European Central Bank roles, with Germany's Markus Brunnermeier expected to become chief economist and France's Laurence Boone tapped to head the markets portfolio. De Cos will take over the role as the euro area faces mounting economic challenges, including inflation rising to four percent in October due to energy price pressures from the conflict involving Iran. He will also inherit major supranational projects such as plans for a digital euro and European capital-markets integration. Furthermore, the incoming president will need to navigate potential financial fragmentation and sovereign debt concerns, particularly regarding France as it approaches a presidential election in April."
     },
     {
-      "title": "Consumer stocks, seen as safe bet amid cracks in AI trade, are among the S&P 500’s biggest losers Monday",
-      "link": "https://www.marketwatch.com/story/consumer-stocks-seen-as-safe-bet-amid-cracks-in-ai-trade-are-among-the-s-p-500s-biggest-losers-monday-80cf8f81?mod=mw_rss_topstories",
-      "source": "MarketWatch – Top Stories",
-      "published_at": "2026-11-23T17:54:00.000Z",
-      "excerpt": "Shares of Kroger and Tyson Foods are down, as Nvidia storms higher"
-    },
-    {
-      "title": "Nvidia shares surge 33% on Jensen Huang‘s return, adding $1tn to company’s value – business live",
-      "link": "https://www.theguardian.com/business/live/2026/nov/23/tech-sell-off-ai-stock-market-support-measures-deployed-south-korea-taiwan-china-ftse-nasdaq-latest-news-updates",
+      "title": "Marlboro maker Altria considering takeover bid for Imperial Brands",
+      "link": "https://www.theguardian.com/business/2026/nov/26/marlboro-maker-altria-considering-takeover-bid-for-imperial-brands",
       "source": "The Guardian – Business",
-      "published_at": "2026-11-23T17:47:00.000Z",
-      "excerpt": "Donald Trump hails Huang as a ‘great patriot and national treasure’ after his surprise reinstatement as Nvidia’s CEO US Politics Live: Trump says he spoke to Nvidia board directly about Jensen Huang…"
+      "published_at": "2026-11-26T14:41:19.000Z",
+      "excerpt": "US tobacco giant Altria has announced it is considering a takeover bid for UK rival Imperial Brands, potentially in an all-cash offer. Altria stated it was also in discussions with a third party regarding the possible acquisition of part of Imperial's business, which indicates the company could be broken up. Under UK takeover regulations, Altria has until 24 December to announce a firm intention to make an offer or formally walk away. The news followed a report by Bloomberg that Japan Tobacco was also evaluating a potential acquisition of Imperial Brands. Altria and Japan Tobacco already collaborate in a joint venture established in 2022 to develop smoke-free products. Following the announcement, shares in Imperial Brands surged by over 14 percent to reach their highest level since 2017, pushing the firm's market valuation to approximately £26bn. Imperial produces well-known cigarette brands such as JPS, Davidoff, Gauloises and Lambert & Butler, alongside Rizla rolling papers and the Blu vaping brand. The company recently announced plans to cut up to 4,600 jobs in a cost-saving initiative incorporating artificial intelligence and other technologies. As a founding member of the FTSE 100 index launched in 1984, Imperial's potential sale follows several other major British companies facing foreign takeover bids or moving their listings abroad during the year."
     },
     {
-      "title": "Nvidia shares up nearly 33% and tech stocks rally after Jensen Huang returns",
-      "link": "https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC – Business",
-      "published_at": "2026-11-23T17:42:37.000Z",
-      "excerpt": "Nvidia shares surged by nearly 33 percent by midday following the shock reinstatement of Jensen Huang as chief executive with immediate effect. Huang's return comes less than two weeks after he resigned following his admission of an affair with a woman alleged to be a Chinese spy, a period during which the chipmaker's shares fell significantly. The announcement helped boost Nvidia's market value by about one trillion dollars and lifted broader stock markets, with the Nasdaq rising by nearly seven percent. Other major technology firms also experienced gains, including Amazon up by nearly four percent, Microsoft up by nearly three percent, and Apple up by less than two percent. Rival chipmakers also saw large increases, with Micron Technology jumping 19 percent and Intel climbing nearly 13 percent. Despite the latest surge, Nvidia's share price remains about 21 percent lower than it was a month ago, following a sharp drop on 4 November over fears of tougher artificial intelligence regulation and an additional 13.7 percent fall on Friday amid a wider market slump and reports of an unconfirmed SEC investigation. Nvidia's board of directors voted unanimously to reinstate the co-founder following"
-    },
-    {
-      "title": "The return of Jensen Huang has saved the U.S. stock market — for now. Why the rebound may not last.",
-      "link": "https://www.marketwatch.com/story/the-return-of-jensen-huang-has-saved-the-u-s-stock-market-for-now-why-the-rebound-may-not-last-f72656ce?mod=mw_rss_topstories",
+      "title": "Futures point to Black Friday gains on Wall Street as global markets welcome U.S. resilience",
+      "link": "https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?mod=mw_rss_topstories",
       "source": "MarketWatch – Top Stories",
-      "published_at": "2026-11-23T16:44:00.000Z",
-      "excerpt": "Investors still have plenty of other problems to worry about."
+      "published_at": "2026-11-26T13:41:00.000Z",
+      "excerpt": "A rebound off lows for the S&P 500 on Wednesday calms bourses after the tech washout."
+    },
+    {
+      "title": "430,000 UK homeowners face £500-plus jump in monthly mortgage payments",
+      "link": "https://www.theguardian.com/money/2026/nov/26/430000-uk-homeowners-500-jump-monthly-mortgage-payments-bank-of-england-interest-rates",
+      "source": "The Guardian – Business",
+      "published_at": "2026-11-26T12:44:46.000Z",
+      "excerpt": "More than 400,000 UK homeowners will experience a monthly mortgage payment increase of over £500 during the next three years as interest rates rise. The Bank of England stated that approximately 6.5 million out of 7 million borrowers rolling off fixed-rate deals before December 2029 will face higher home loan costs. While 3.4 million borrowers will see monthly increases of less than £100, another 2.7 million will face rises between £100 and £500. These warnings follow the Bank of England's decision to hike interest rates from 3.75% to 4%, with financial markets predicting three further quarter-point rises by the summer of 2027. Over the coming year alone, roughly 1 million households will see their payments go up by nearly £200 a month. Sarah Breeden, the Bank's deputy governor for financial stability, noted that households are entering this period with strong balance sheets and relatively low debt, meaning the shock should be absorbable in aggregate. Beyond housing, the Bank highlighted growing cybersecurity and artificial intelligence threats, warning that outages at major tech firms expose vulnerabilities in business technology dependencies. Governor Andrew Bailey also raised concerns that open-source AI models developed in China could be exploited by malicious actors due to weaker safeguards. Additionally, the Bank warned that emerging quantum computing capabilities could eventually undermine the encryption technology protecting essential financial transactions. In response to these evolving risks, the Bank emphasised the need for sustained investment by the financial sector to ensure operational resilience and protect vital services."
+    },
+    {
+      "title": "Capital preservation rather than chasing the market is how hedge funds are negotiating this volatility",
+      "link": "https://www.marketwatch.com/story/capital-preservation-rather-than-chasing-the-market-higher-is-how-hedge-funds-are-negotiating-market-volatility-f4288b71?mod=mw_rss_topstories",
+      "source": "MarketWatch – Top Stories",
+      "published_at": "2026-11-26T12:37:00.000Z",
+      "excerpt": "After a strong first half, performance for the hedge fund sector has dipped in the second half, and Goldman Sachs expects the investor class to try and hold onto what they have for now."
     }
   ]
 }

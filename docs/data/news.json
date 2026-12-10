@@ -1,154 +1,149 @@
 {
-  "generated_at": "2026-12-07T19:48:07.889Z",
+  "generated_at": "2026-12-10T22:56:57.189Z",
   "schedule": "Mon & Thu 07:00 Europe/London",
   "cloud": {
     "partnerships": [
       {
-        "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-        "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+        "title": "Instinct brings its AI agent to Google Messages with RCS support",
+        "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
         "source": "TechCrunch",
-        "published_at": "2026-12-07T18:39:09.000Z",
-        "excerpt": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership to cover 50 communities across 10 major United States metropolitan areas by 2027. The expansion includes seven new metro areas comprising Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix, and Philadelphia, alongside existing operations in Dallas-Fort Worth, Atlanta, and Charlotte. This development highlights a wider industry trend of rapid scaling as drone delivery moves into the mainstream across the United States. Other major players are also advancing their networks, with Amazon expanding its Prime Air service and Uber partnering with Zipline to target one million daily deliveries by the end of 2029. DoorDash recently received Part 135 air carrier certification from the Federal Aviation Administration and launched a new business named DoorDash Air. However, DoorDash still requires federal approval to fly its drones beyond the operator's visual line of sight, whereas competitors like Wing, Amazon, and Zipline have already secured this clearance. DoorDash and Wing originally partnered in Australia in 2022 before bringing their collaboration to the United States. Despite this growth, the expanding footprint has faced local opposition, with residents near Amazon operations raising concerns regarding noise, privacy, and safety, which led to a temporary withdrawal of a drone hub plan in Massachusetts."
-      },
-      {
-        "title": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
-        "link": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities",
-        "source": "The Verge",
-        "published_at": "2026-12-07T13:36:48.000Z",
-        "excerpt": "DoorDash and Alphabet subsidiary Wing are expanding their drone delivery partnership to scale operations across 50 communities in 10 major cities by 2027. Beginning next year, the service will introduce airborne restaurant takeout deliveries to Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix, and Philadelphia. These locations will join existing operations in Dallas-Fort Worth, Atlanta, and Charlotte. The companies aim to deliver meals and household essentials to customers' homes in under four minutes. To achieve these turnaround times, deliveries will originate from local restaurants, national chains like Panera Bread and Chopt, and DoorDash DashMart convenience hubs. Common orders include fresh salads, family dinners, and last-minute grocery items such as candy, energy drinks, and baking soda. Even residents in the target cities who order eligible items are not guaranteed airborne delivery, as DoorDash’s Autonomous Delivery Platform determines in real time whether to route an order to a human courier, a Wing drone, or a Dot sidewalk robot based on efficiency. The expansion comes as weekly drone deliveries more than doubled between mid and late 2026 across the three active metropolitan areas. Additionally, Wing estimates that its Dallas-Fort Worth flights diverted 2.6 million miles from local roads over the past year. This rollout arrives alongside competing efforts, as Amazon plans for Prime Air drones to operate in 500 US cities, while Uber and Zipline also expand their partnership."
+        "published_at": "2026-12-10T16:39:55.000Z",
+        "excerpt": "Artificial intelligence startup Instinct is expanding its service to Google Messages with support for Rich Communication Services, providing a modern texting standard as an alternative to traditional SMS. The company, which is valued at $10 billion, already operates across Apple iMessage, WhatsApp, standard SMS, Telegram, and email. Through this new partnership, Instinct will now function within the native default messaging applications on both major mobile operating systems. Founder Noah Shinn noted on social media that U.S. users currently send over one billion messages daily on the Android platform. The updated functionality is initially rolling out to users in the United States, with global RCS support scheduled for release in the near future. This integration allows the AI agent to utilise advanced RCS capabilities, including read receipts, typing indicators, and the sharing of high-resolution photographs. The move highlights Instinct's distribution strategy of embedding its technology within existing communication habits rather than compelling users to install a standalone application. Additionally, the startup confirmed that individuals switching between different messaging platforms will maintain a continuous experience, retaining their stored memory, assigned tasks, and connected accounts."
       }
     ],
     "acquisitions": [],
     "launches": [
       {
-        "title": "The PlayStation 5 is back in stock",
-        "link": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+        "title": "The Odyssey 4K Blu-ray is supposed to look that way",
+        "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
         "source": "The Verge",
-        "published_at": "2026-12-07T19:04:46.000Z",
-        "excerpt": "The PS5 Pro and the original PS5 next to each other. | Photo: Vjeran Pavic / The Verge The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are h…"
+        "published_at": "2026-12-10T22:01:48.000Z",
+        "excerpt": "The 4K Blu-ray release of The Odyssey has left home theatre enthusiasts frustrated due to its dark and muted visual presentation. Unlike most films that take advantage of high dynamic range and extended colour gamuts on 4K discs, this release features an HDR version where bright areas do not pop and shadows in dark scenes appear grey rather than deep black. Testing by YouTube channels HDTVTest and Shane Lee revealed that the maximum HDR brightness across the disc reaches only 97 to 110 nits, with colours falling within the standard Rec.709 gamut rather than wider gamuts like DCI-P3 or BT.2020. This technical reality contrasts sharply with modern television displays capable of achieving peak brightness levels of thousands of nits. When questioned about the underwhelming technical metrics, the film's senior digital colorist, Kostas Theodosiou, confirmed that the appearance was a deliberate creative decision. He stated that director Christopher Nolan and director of photography Hoyte van Hoytema personally supervised the HDR mastering to ensure the images looked correct according to their artistic vision rather than maximising brightness. Furthermore, the home release differs from the theatrical version by using a 16:9 aspect ratio and relying on static HDR10 metadata instead of Dolby Vision. While viewers may choose to adjust their television settings or use dynamic tone mapping to improve visibility, the distinctive look is precisely what the filmmakers intended for the home viewing experience."
       },
       {
-        "title": "Introducing the new Amazon Bedrock console",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+        "title": "AWS Quick is now available in the South America (São Paulo) Region",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
         "source": "AWS What's New",
-        "published_at": "2026-12-07T15:43:00.000Z",
-        "excerpt": "Amazon Web Services has launched a redesigned console for Amazon Bedrock, aimed at assisting organisations in building, governing, and scaling generative AI applications. The updated interface centralises model discovery, testing, API access, and monitoring into a single workflow designed to facilitate the transition from evaluation to production. Users begin in the model catalog to explore frontier and open-weight models from major providers, which can then be evaluated and compared within the Workbench tool prior to writing any code. Developers can connect their applications using either existing Anthropic- and OpenAI-compatible APIs or Amazon Bedrock's native Converse and InvokeModel APIs. For scaling operations, the dashboard provides usage monitoring across the entire account. Additionally, users can enable model invocation logging to record requests for deeper analysis and detail. The redesigned console is currently available across all commercial AWS regions."
+        "published_at": "2026-12-10T19:57:00.000Z",
+        "excerpt": "Amazon Web Services has announced the availability of AWS Quick in the South America (São Paulo) Region. Business teams operating in this region can now access chat functionality, research tools, agents, and collaborative spaces in addition to pre-existing dashboard features. The service enables users to ask questions regarding enterprise data and connected applications, and subsequently transform the generated answers into documents, presentations, and spreadsheets. Furthermore, individuals can conduct research backed by cited sources, construct custom agents, and share knowledge bases, agents, and dashboards with colleagues. Practical applications include requesting Quick to compare quarterly spending against financial plans while incorporating context from emails to draft shareable summaries. The platform integrates with various business applications and internal knowledge bases via built-in connectors, while consolidating pending approvals into a single activity feed. Administrators retain control over access permissions and governance protocols, which encompass encryption supported by customer-managed keys. Detailed information regarding regional availability can be found within the AWS Quick User Guide and the official product page."
       },
       {
-        "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+        "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
         "source": "AWS What's New",
-        "published_at": "2026-12-07T15:11:00.000Z",
-        "excerpt": "Web Search on Amazon Bedrock is now accessible on the bedrock-runtime endpoint for all supported OpenAI GPT frontier models. This feature was previously compatible with the bedrock-mantle endpoint, but users can now integrate web grounding into applications running on bedrock-runtime without needing to switch endpoints. Furthermore, developers can combine this functionality with cross-Region inference to route requests across multiple AWS Regions to achieve higher throughput. The built-in, server-side tool executes web searches entirely within the AWS infrastructure, ensuring that data residency is maintained inside a secured environment with zero data egress. The service incorporates domain filtering and user location settings while supporting English, Spanish, French, German, Italian, and Japanese languages. The search capability merges an Amazon-operated web index comprising tens of billions of continuously updated documents with a knowledge graph containing verified facts. Instead of returning raw web pages, the system provides semantic snippets that fit efficiently into the model context window with low latency. By adding a single tool to an OpenAI Responses API request, Amazon Bedrock manages the search server-side and delivers a grounded response complete with citations. The updated functionality is generally available across specific US and Global cross-Region inference profiles originating from the IAD, PDX, and CMH locations. Authorization, tool invocation, and AWS CloudTrail logging remain in the source Region, while model inference occurs within a Region permitted by the chosen inference profile."
+        "published_at": "2026-12-10T19:52:00.000Z",
+        "excerpt": "Amazon Web Services has announced the availability of AWS Quick in the Asia Pacific (Mumbai) Region, expanding its functionality beyond the dashboards previously accessible to local business teams. Users in this region can now utilise chat, research tools, agents, and spaces to streamline their workflows. The service allows business users to ask questions across internal data and connected applications, transforming the generated answers into documents, presentations, and spreadsheets. Additionally, users can conduct research supported by cited sources, construct custom agents, and share knowledge, agents, and dashboards across their teams. For instance, teams can query Quick to compare current quarterly spending against established plans, integrate context from emails, and automatically draft summaries for distribution. AWS Quick integrates with various business applications and knowledge bases via built-in connectors, while also centralising pending approvals into a single activity feed. Administrators retain control over access management and governance protocols, which include data encryption supported by customer-managed keys. Further information regarding regional availability can be found in the AWS Quick User Guide and the official product page."
       },
       {
-        "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+        "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+        "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+        "source": "Ars Technica",
+        "published_at": "2026-12-10T19:48:22.000Z",
+        "excerpt": "Amazon plans to enter the mobile artificial intelligence gadgets space next year, according to Panos Panay, the senior vice president of devices and services. Speaking on a podcast, Panay stated that the company is developing a range of new devices featuring different form factors to bring advanced reasoning and agentic capabilities from the home into the pocket. While he did not specify the exact types of hardware being explored, he noted that smart glasses remain a possibility because he appreciates the form factor. Bloomberg reported that Panay stopped short of confirming any plans to release a smartphone. The hardware expansion coincides with Amazon's efforts to monetise Alexa through Alexa+, a subscription-based generative artificial intelligence version of the voice assistant. Panay observed that users currently interact with Alexa significantly more when using Alexa+, leading to increased shopping frequency and higher order values. However, expanding into mobile devices presents challenges as hardware vendors work to prove the tangible benefits of artificial intelligence. Market research indicates that many consumers remain sceptical about integrating artificial intelligence into their daily lives, citing reasons such as a lack of need and privacy concerns. Furthermore, broader public opinion surveys show that a notable percentage of adults expect artificial intelligence to have a negative impact on society and on them personally over the coming decades."
+      },
+      {
+        "title": "AWS Quick is now available in the Europe (Paris) Region",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
         "source": "AWS What's New",
-        "published_at": "2026-12-07T14:35:00.000Z",
-        "excerpt": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud Germany Region. This feature allows users to run workloads that require microsecond read latency and cannot tolerate data loss, while simultaneously satisfying data residency, operational autonomy, and resiliency requirements. The durability feature stores data in a Multi-AZ transactional log that facilitates fast failover, recovery, and node restarts. Customers can select between two write options depending on their specific performance and data protection needs. Synchronous writes persist data across a minimum of two Availability Zones prior to responding to the client, which ensures zero data loss alongside single-digit millisecond write latency. Alternatively, asynchronous writes persist data after responding to the client, thereby maintaining microsecond write latency without incurring extra costs, though this option risks the loss of up to ten seconds of uncommitted data during a rare failure. Both configurations preserve microsecond read performance. This capability is suitable for a variety of demanding applications, including long-term memory for artificial intelligence agents, agent workflow states, retrieval-augmented generation knowledge bases, payment tokenization, and real-time inventory management. Durability is supported for Valkey version 9.0 and newer releases. Users can enable the feature when provisioning a new cluster via the AWS Management Console, AWS SDK, or AWS CLI."
-      },
-      {
-        "title": "Cohere updates its open source transcription model, launches a nano version",
-        "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-        "source": "TechCrunch",
-        "published_at": "2026-12-07T14:00:00.000Z",
-        "excerpt": "Canadian artificial intelligence company Cohere has released an updated version of its transcription model alongside a smaller nano variant. The new model, named Transcribe 2, retains its two-billion-parameter size while achieving a lower word error rate than its predecessor. Additional features introduced in Transcribe 2 include word-level timestamps, automatic language detection, and both verbatim and clean model options suited for dictation applications. Cohere stated that the updated model is trained to handle background noise, far-field speech, and echo effectively. The company also launched a Nano version featuring 450 million parameters, which is designed to operate on consumer devices. According to Cohere, Transcribe 2 ranks as the highest open model on HuggingFace’s OpenASR leaderboard and outperforms closed alternatives such as ElevenLabs’ Scribe v3. This release contributes to a growing market of open speech recognition models that developers can utilise for applications including dictation, voice notes, and meeting transcription. Other recent developments in the sector include Nvidia launching its Nemotron Transcribe 3.5 model with support for 40 languages and Google adding Gemma on-device models to its AI edge gallery application."
+        "published_at": "2026-12-10T19:46:00.000Z",
+        "excerpt": "Amazon Web Services has announced the availability of AWS Quick in the Europe (Paris) Region. Business teams operating in this region now have access to a suite of features including chat, research capabilities, artificial intelligence agents, and collaborative spaces, supplementing the dashboards that were previously deployed there. Users can query data across their business repositories and connected applications, transforming the generated answers into documents, presentations, and spreadsheets. The service also enables users to conduct research backed by cited sources, construct custom agents, and share knowledge, agents, and dashboards across teams. For instance, workers can ask the tool to evaluate current quarterly spending against established budgets, incorporate context from emails, and produce a draft summary for colleagues. Connectivity to external business applications and knowledge bases is facilitated via built-in connectors, while an activity feed consolidates pending approvals into a single location. Furthermore, administrators are provided with tools to oversee access controls and governance, which includes data encryption supported by customer-managed keys. Further details regarding regional availability can be found within the AWS Quick User Guide and the official product page."
       }
     ]
   },
   "geo": [
     {
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "published_at": "2026-12-07T19:03:43.000Z",
-      "excerpt": "Liang Jie Cai, a forty-two-year-old restaurant chef and Chinese immigrant, was attacked while commuting home on a New York City subway on twenty-fifth November. The assault began on a train in Brooklyn and continued onto the platform at the Fort Hamilton Parkway stop, where video footage showed the victim being punched, knocked to the ground and having his head stomped on. Liang was placed on life support after undergoing emergency surgery for a severe brain injury, and he died from his injuries on fourth December. The New York Medical Examiner's Office officially ruled the death a homicide caused by blunt force injuries to the head. Three minors have been arrested and charged in connection with the attack, comprising a seventeen-year-old boy, a fifteen-year-old girl and a boy who was twelve at the time of the incident and is now thirteen. The Brooklyn District Attorney's Office planned to upgrade charges against the seventeen-year-old to murder, while the younger suspects face charges including attempted murder and assault. Prosecutors stated that there is currently insufficient evidence to classify the killing as a hate crime. Thousands of people participated in a march across the Brooklyn Bridge to protest the attack, and a fundraiser for the victim's family raised nearly five million dollars. Liang is survived by a wife, an eleven-year-old son and a seventy-five-year-old mother, with local officials working to secure visas for his family members in China to travel to the United States.",
+      "published_at": "2026-12-10T21:51:00.000Z",
+      "excerpt": "Former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as Israel's prime minister after his fragile minority government won a confidence vote in parliament. Eisenkot and his coalition of right-wing, ultra-Orthodox, centrist and left-wing parties secured 58 votes in the Knesset, falling short of an outright majority of 61. The 66-year-old becomes Israel's first Mizrahi prime minister and vowed to heal societal divisions following an inconclusive general election. In a combative response, outgoing prime minister Netanyahu defended his record and branded the new administration a government of fraud and lies. Eisenkot stated that his government aims to close the chapter of the October 7 attacks and address security failures through a state commission of inquiry. His administration is expected to crack down on extremist settler violence in the West Bank, show flexibility on post-war Gaza peace plans, and implement US President Donald Trump's 20-point peace plan. The new prime minister also pledged to mend frayed ties with international allies and reach out to Israel's Arab citizens. Meanwhile, Netanyahu and his far-right partners have promised to lead a daily struggle to bring down the new left-wing government. World leaders, including UK Prime Minister Andy Burnham and French President Macron, offered their congratulations and expressed hope for regional peace and strengthened diplomatic relations.",
       "also_covered_by": [
-        "Deutsche Welle – Top"
+        "Al Jazeera English",
+        "Deutsche Welle – Top",
+        "France 24 – English"
       ],
-      "sources_count": 2
+      "sources_count": 4
     },
     {
-      "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-      "link": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
+      "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+      "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
       "source": "The Guardian – World",
-      "published_at": "2026-12-07T18:30:23.000Z",
-      "excerpt": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday An investigation has been launched after a woman serving 30 years for the murder of her…",
-      "also_covered_by": [
-        "BBC World"
-      ],
-      "sources_count": 2
-    },
-    {
-      "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-      "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-      "source": "The Guardian – World",
-      "published_at": "2026-12-07T18:08:42.000Z",
-      "excerpt": "Elon Musk’s Tesla and SpaceX have abruptly ended discussions regarding a potential mega merger that would have created one of the largest companies in the world. In a filing submitted to the US stock exchange on Monday, Tesla revealed that both ventures were unable to reach an agreement on the terms of a combination. Valuation proved to be a major sticking point during the negotiations, alongside other unresolved issues. SpaceX is valued at approximately $1.75tn, whilst Tesla has a market capitalisation of $1.45tn. Following the announcement, Tesla shares fell by 11% on Wall Street, and SpaceX stock dropped by 3%. Musk, who serves as the largest shareholder in both companies, had initially raised the idea of a merger in October and supported the combination. The proposed deal would have united Tesla’s car manufacturing, robotics, and energy operations with SpaceX’s rockets, satellites, and artificial intelligence businesses. However, the transaction would have faced intense regulatory scrutiny due to Tesla’s manufacturing footprint in China and SpaceX’s status as a major US government contractor. Special committees established by both boards have now been dissolved, and advisers have been dismissed. SpaceX stated that it will continue focusing on its standalone strategy, while analysts offered mixed reactions regarding the long-term implications for both firms.",
-      "also_covered_by": [
-        "BBC World"
-      ],
-      "sources_count": 2
-    },
-    {
-      "title": "Government declares Nigeria Ebola-free after 42 days without infection",
-      "link": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published_at": "2026-12-07T16:22:49.000Z",
-      "excerpt": "Nigeria has been officially declared Ebola-free by the government after completing the mandatory forty-two-day monitoring period without recording any new infections. Health Minister Muhammad Ali Pate made the announcement on Monday during the opening of a global ministerial conference on antimicrobial resistance in Abuja. The declaration follows the evacuation of Nigeria's single confirmed patient, a forty-two-year-old Swiss woman who contracted the Bundibugyo virus in Uganda. The patient was flown to Switzerland for treatment in October and has since recovered fully. World Health Organization chief Tedros Adhanom Ghebreyesus praised the milestone at the conference, attributing the success to dedicated health authorities, frontline workers, and public vigilance. According to World Health Organization protocols, a nation may declare an epidemic over once a forty-two-day countdown has elapsed following the departure or recovery of the final confirmed case. This recent incident was the first to be recorded in West Africa, briefly reviving memories of the severe regional outbreak in two thousand and fourteen. Although the case was initially detected in Lagos, a densely populated commercial hub, rapid containment efforts prevented further transmission. Meanwhile, the Democratic Republic of Congo continues to grapple with its largest recorded Ebola epidemic, which Tedros noted is being severely hampered by escalating rebel violence in the eastern region.",
-      "also_covered_by": [
-        "Deutsche Welle – Top"
-      ],
-      "sources_count": 2
-    },
-    {
-      "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
-      "link": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
-      "source": "The Guardian – World",
-      "published_at": "2026-12-07T16:17:37.000Z",
-      "excerpt": "Israeli opposition leader Gadi Eisenkot has announced the formation of a new government in an unprecedented gamble aimed at unseating Prime Minister Benjamin Netanyahu. Eisenkot warned voters that the outgoing administration was willing to risk another war with Iran and domestic violence simply to retain power. Caretaker defence minister Israel Katz subsequently accused Eisenkot of rushing the announcement specifically to prevent a joint Israeli-American attack on Iran, a claim Eisenkot strongly denied. President Isaac Herzog also rejected Katz's assertion that he had asked for the announcement to be delayed for security reasons. Eisenkot must now submit his coalition to a Knesset vote of confidence within a week. If successful, he will become prime minister, while failure would prolong Netanyahu's rule by several months. The proposed coalition faces potential vulnerabilities, as some Jewish Israeli lawmakers object to relying on the votes of Palestinian-led parties. To mitigate this risk, negotiations have continued with the ultra-Orthodox United Torah Judaism party to secure a Jewish majority. Avigdor Lieberman, designated as future defence minister, has pushed for a deal with the ultra-Orthodox faction, though its spiritual leaders remained divided on whether to approve it. Eisenkot's gamble rests on the hope that rival parties will put aside their grievances and prioritise ousting Netanyahu during the upcoming parliamentary vote.",
+      "published_at": "2026-12-10T22:28:35.000Z",
+      "excerpt": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national ruptu…",
       "also_covered_by": [
         "Al Jazeera English"
+      ],
+      "sources_count": 2
+    },
+    {
+      "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+      "link": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle – Top",
+      "published_at": "2026-12-10T22:02:00.000Z",
+      "excerpt": "The Israeli parliament has voted in favour of a coalition government headed by Gadi Eisenkot, replacing Benjamin Netanyahu as prime minister. During Thursday's session, 58 lawmakers voted for the coalition, 50 voted against, and 11 abstained, allowing Eisenkot to form a government despite falling short of an overall majority. Netanyahu and his supporters left the chamber before Eisenkot was officially sworn in as the country's 15th prime minister. Supporters of the new leader subsequently celebrated in the streets of Tel Aviv, while Netanyahu vowed fierce opposition to the administration. Eisenkot assembled his coalition from across the political spectrum, including the ultra-Orthodox United Torah Judaism party. The 66-year-old former head of the Israel Defense Forces pledged to continue ongoing military campaigns while cracking down on settler violence in the occupied West Bank. He also promised an official inquiry into the security failures surrounding the October 7, 2023 attacks and announced plans to address military service exemptions. International leaders, including US President Donald Trump and European officials, offered their congratulations following the transition of power.",
+      "also_covered_by": [
+        "France 24 – English"
+      ],
+      "sources_count": 2
+    },
+    {
+      "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
+      "link": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz",
+      "source": "The Guardian – World",
+      "published_at": "2026-12-10T17:22:57.000Z",
+      "excerpt": "Ulrich Siegmund, the newly elected far-right leader of Saxony-Anhalt, attended a meeting of Germany’s 16 state premiers in Berlin on Thursday, marking the first time the Alternative für Deutschland has participated in the federal policy gathering. Chancellor Friedrich Merz called the meeting, encountering Siegmund for the first time and intending to shake his hand, while protesters gathered outside the Chancellery to demonstrate against Siegmund’s plans. State leaders remained divided on how to interact with Siegmund, with some declaring an outright boycott and others refusing to rule out working with him. Merz defended the continued existence of the firewall strategy against cooperating with the AfD during a Bundestag session, insisting that anyone working with the party had no place in his Christian Democratic Union. Former chancellor Angela Merkel stated that it could not be ruled out that CDU MPs helped vote Siegmund into office, describing his election as a historic turning point and a very bitter day. Reports also emerged that the Centre for Political Beauty approached men’s national football team coach Jürgen Klopp in an attempt to block Siegmund’s victory by motivating CDU members. Meanwhile, Manuela Schwesig announced her run for the leadership of the Social Democratic Party and joined a group of ten state leaders calling for an examination of legal steps to ban the AfD. Activists urged leaders not to treat Siegmund with normality or allow a handshake and joint photograph at the Chancellery.",
+      "also_covered_by": [
+        "Al Jazeera English"
+      ],
+      "sources_count": 2
+    },
+    {
+      "title": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+      "link": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
+      "source": "France 24 – English",
+      "published_at": "2026-12-10T16:00:55.000Z",
+      "excerpt": "President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine,…",
+      "also_covered_by": [
+        "NPR – World"
       ],
       "sources_count": 2
     }
   ],
   "invest": [
     {
-      "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-      "link": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-      "source": "CNBC – Top News",
-      "published_at": "2026-12-07T18:39:32.000Z",
-      "excerpt": "The Federal Reserve is widely anticipated to increase its benchmark interest rate at its upcoming meeting, driven by recent inflation data that showed core price pressures accelerating at their fastest pace in three years. A weaker-than-expected November jobs report has reinforced expectations for a quarter-percentage-point increase rather than a larger move, with investors heavily pricing in the decision. Policymakers are aiming to bring inflation back towards the central bank's two percent long-term target, a threshold it has exceeded for over five years. While the federal funds rate governs overnight loans between banks, adjustments ripple through the wider economy to influence various borrowing and savings costs. Consumers and businesses can generally expect more expensive borrowing, which helps cool economic activity and temper inflation. Specifically, variable-rate debt such as credit cards and home equity lines of credit typically see rates adjust upwards within one or two billing cycles. Conversely, savers may benefit from higher yields on deposit products like high-yield savings accounts and certificates of deposit, although rates at large retail banks often lag behind top market offers. Fixed-rate debt, including federal student loans and existing auto loans, remains insulated from immediate policy changes, while new loans and private student financing may face increased costs."
-    },
-    {
-      "title": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
-      "link": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
-      "source": "CNBC – Top News",
-      "published_at": "2026-12-07T18:09:44.000Z",
-      "excerpt": "Micron Technology has emerged as a major battleground stock on Wall Street, with recent conflicting analyst calls highlighting uncertainty over the duration of its earnings strength. Bernstein downgraded the stock to market perform and slashed its price target to $760, while Goldman Sachs upgraded it to buy with a price target of $1,100. Despite a recent decline from earlier highs, Micron shares have recorded significant gains this year, though the valuation has compressed sharply amid broader concerns over artificial intelligence investments and data center spending. Both firms anticipate memory prices falling in 2028 as manufacturing capacity increases, but they disagree on the severity of the decline and the resilience of Micron's profitability. Bernstein argues that falling demand from personal computer and smartphone makers, along with export controls affecting Chinese cloud companies, signals an approaching turning point in the memory cycle. Conversely, Goldman Sachs contends that strong artificial intelligence server demand will keep supply tight and that the market has become overly pessimistic about the company's prospects. An upcoming expiration of restrictions on share repurchases tied to CHIPS Act funding offers a potential catalyst for the stock, with the company holding substantial projected free cash flow. Upcoming earnings reports are expected to provide further clarity on capital return plans and memory pricing trends."
-    },
-    {
-      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+      "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
       "source": "MarketWatch – Top Stories",
-      "published_at": "2026-12-07T16:15:00.000Z",
-      "excerpt": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”"
+      "published_at": "2026-12-10T21:39:00.000Z",
+      "excerpt": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline."
     },
     {
-      "title": "UK house prices rise but market remains subdued, says Lloyds",
-      "link": "https://www.theguardian.com/money/2026/dec/07/uk-housing-market-returns-to-growth-but-house-prices-remain-subdued-says-lloyds",
-      "source": "The Guardian – Business",
-      "published_at": "2026-12-07T08:10:28.000Z",
-      "excerpt": "First rise in prices since June belies fact prices are lower than a year ago with a sluggish market forecast into 2027 Business live – latest updates The UK housing market returned to growth in Novem…"
+      "title": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks.",
+      "link": "https://www.marketwatch.com/story/has-nvidia-reached-peak-negativity-wall-street-is-divided-as-10-q-lays-bare-the-mounting-risks-98d73d62?mod=mw_rss_topstories",
+      "source": "MarketWatch – Top Stories",
+      "published_at": "2026-12-10T21:24:00.000Z",
+      "excerpt": "Nvidia has released its delayed 10-Q filing, which includes a more expansive discussion of governance and regulatory risks facing the company. Wall Street analysts are currently divided on how manageable these mounting challenges will be for the technology firm going forward. The updated regulatory disclosures outline various potential hurdles that could impact future operations and market positioning. While some financial experts believe the newly highlighted risks are already priced into the stock and represent peak negativity, others caution that the compliance and oversight issues warrant greater concern. The expanded commentary provides a detailed look into the corporate governance factors currently under scrutiny by market observers. Nvidia continues to navigate a complex landscape of international regulations and competitive pressures as demand for its hardware remains high. The divergence in analyst opinions highlights the uncertainty surrounding the company's ability to maintain its recent trajectory amidst these newly articulated challenges. Investors are carefully weighing the disclosures in the filing to determine the long-term implications for the semiconductor giant."
     },
     {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC – Business",
-      "published_at": "2026-12-04T21:14:42.000Z",
-      "excerpt": "Nvidia shares fell by nearly eight percent and broader US markets slid as investor concerns intensified over the sustainability of the artificial intelligence boom. The tech-heavy Nasdaq Composite Index closed down 2.4 percent, while the S&P 500 ended the day down about 1.5 percent. Nvidia faced additional pressure following reports that it was delaying its quarterly financial report due to an independent board investigation into export control rule violations and an affair involving chief executive Jensen Huang, who also faced a congressional grilling earlier in the week. Other chipmakers and neocloud data centre companies experienced heavy losses, while Bitcoin hit a two-year low after tech firms urged organisations to urgently update encryption systems regarding potential AI threats. Market sentiment was further weighed down by a surprise fall of 6,000 in US jobs in November alongside fears of an upcoming Federal Reserve rate rise. These combined factors prompted a rotation into defensive sectors like consumer staples, driving up companies such as Walmart. Meanwhile, Asian stock markets closed lower, with Japan's Nikkei 225 down 2.7 percent and South Korea's Kospi index falling five percent. Conversely, the UK's FTSE 100 rose and briefly passed the 11,000-point mark for the first time, acting as an oasis of calm due to its lower exposure to tech volatility. Analysts noted that investors remain nervous about whether enormous AI spending levels are currently aligned with actual financial returns."
+      "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+      "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+      "source": "CNBC – Top News",
+      "published_at": "2026-12-10T20:59:16.000Z",
+      "excerpt": "Wall Street is increasing its momentum in tokenized securities as major exchanges launch initiatives to integrate traditional stocks and exchange-traded funds onto blockchain infrastructure. Nasdaq announced plans to launch a trading venue named Latitude ATS alongside Nasdaq Equity Tokens, with both scheduled for release in the second quarter of 2027. Cboe Global Markets stated it is exploring options to bring its listed ETFs and stocks on-chain through a partnership with Ondo Finance to broaden international investor access. The push towards tokenisation aims to facilitate always-on markets, fractional ownership, quicker settlement, and improved utility of securities as collateral. Both Nasdaq and Cboe are adopting issuer-led models that ensure companies retain explicit control and approval over whether their assets are tokenised. This strategy contrasts with other ventures where target companies declined participation, highlighting ongoing industry debates regarding corporate governance over tokenised shares. Cboe noted that ETFs present an easier initial entry point for tokenisation compared to individual equities due to diversified exposure and fewer company-specific complications. Representatives from both exchanges emphasised that the transition will occur gradually through education and cooperation rather than an immediate market upheaval. While near-term growth is partially driven by offshore demand for exposure to United States equities, exchange executives stress that issuer consent remains a fundamental requirement for their initiatives."
+    },
+    {
+      "title": "Here's the inflation breakdown for November 2026 — in one chart",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+      "source": "CNBC – Top News",
+      "published_at": "2026-12-10T19:05:08.000Z",
+      "excerpt": "The consumer price index decreased by 0.1% in November relative to October, marking the first negative monthly reading since June according to the Bureau of Labor Statistics. This monthly slowdown was largely driven by declining energy and gasoline prices, with gasoline falling nearly 9% and Brent crude dropping to around $90 per barrel. Despite the monthly decrease, the annual inflation rate remained unchanged at 3.7% in November. Consumers continued to face rising costs in several categories, including food, motor vehicle insurance, telephone services and electricity. Groceries recorded their highest monthly increase since April, while specific food items such as tomatoes, lettuce and instant coffee also saw notable price hikes. Economists noted that these persistent expenses could continue to strain household budgets and influence consumer sentiment. Meanwhile, the Federal Reserve raised its benchmark interest rate by a quarter percentage point on Wednesday and signalled further potential hikes. Analysts suggested that factors such as artificial intelligence infrastructure development and past high diesel prices will continue to exert upward pressure on inflation."
+    },
+    {
+      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "link": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+      "source": "CNBC – Top News",
+      "published_at": "2026-12-10T18:22:39.000Z",
+      "excerpt": "Buy now, pay later lender Affirm has received approval from the Federal Deposit Insurance Corporation for a deposit insurance application for a proposed Nevada-chartered industrial bank. The industrial bank charter permits Affirm to own an FDIC-insured bank while exempting the parent company from the consolidated Federal Reserve supervision applied to traditional bank holding companies. Affirm Bank is scheduled to begin operations in July 2027 during the company's fiscal year 2028 and will take deposits and originate loans. This development arrives alongside a projected record holiday shopping season for the buy now, pay later sector, with Adobe Analytics forecasting online holiday purchases financed through these services to exceed $21 billion in November and December. Meanwhile, the Federal Reserve raised its benchmark interest rate by a quarter percentage point to a range of four percent to four point twenty-five percent, signalling further increases for the following year. Affirm currently relies on bank partners and roughly two hundred capital markets investors to fund its lending through warehouse credit facilities, securitizations, and loan sales. Access to customer deposits will provide the company with a cheaper and more stable funding source to protect margins and offer competitive terms amid rising borrowing costs. Affirm shares have fallen about fifteen percent over the year despite continuous growth in transaction volume, gross merchandise volume, and revenue. Competitors are also utilising banking structures, as Swedish rival Klarna applied for a United States banking license and Block has operated its own industrial bank since 2021. Affirm chief executive Max Levchin stated that Affirm Bank represents a long-term investment, and the wholly owned subsidiary will be subject to federal and Nevada banking regulations. Operating the bank involves additional capital, liquidity, and compliance requirements, along with potential credit risk if Affirm retains more loans on its balance sheet, and the FDIC approval remains subject to specific conditions."
     }
   ]
 }

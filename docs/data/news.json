@@ -1,149 +1,148 @@
 {
-  "generated_at": "2026-12-10T22:56:57.189Z",
+  "generated_at": "2026-12-17T13:18:34.981Z",
   "schedule": "Mon & Thu 07:00 Europe/London",
   "cloud": {
-    "partnerships": [
+    "partnerships": [],
+    "acquisitions": [
       {
-        "title": "Instinct brings its AI agent to Google Messages with RCS support",
-        "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+        "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+        "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
         "source": "TechCrunch",
-        "published_at": "2026-12-10T16:39:55.000Z",
-        "excerpt": "Artificial intelligence startup Instinct is expanding its service to Google Messages with support for Rich Communication Services, providing a modern texting standard as an alternative to traditional SMS. The company, which is valued at $10 billion, already operates across Apple iMessage, WhatsApp, standard SMS, Telegram, and email. Through this new partnership, Instinct will now function within the native default messaging applications on both major mobile operating systems. Founder Noah Shinn noted on social media that U.S. users currently send over one billion messages daily on the Android platform. The updated functionality is initially rolling out to users in the United States, with global RCS support scheduled for release in the near future. This integration allows the AI agent to utilise advanced RCS capabilities, including read receipts, typing indicators, and the sharing of high-resolution photographs. The move highlights Instinct's distribution strategy of embedding its technology within existing communication habits rather than compelling users to install a standalone application. Additionally, the startup confirmed that individuals switching between different messaging platforms will maintain a continuous experience, retaining their stored memory, assigned tasks, and connected accounts."
+        "published_at": "2026-12-16T18:00:00.000Z",
+        "excerpt": "Cognition, the creator of the AI coding agent Devin, has announced the acquisition of security firm Zellic in its second cyber acquisition in as many months. Zellic is widely known for providing contract security work for prominent cryptocurrency projects such as Zcash, the Solana Foundation, and Polymarket. The transaction also includes V12, which is an autonomous application-security agent that was previously spun off from Zellic. Cognition has chosen not to disclose the financial terms or specific conditions of the acquisition. This corporate move follows Cogn"
       }
     ],
-    "acquisitions": [],
     "launches": [
       {
-        "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-        "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-        "source": "The Verge",
-        "published_at": "2026-12-10T22:01:48.000Z",
-        "excerpt": "The 4K Blu-ray release of The Odyssey has left home theatre enthusiasts frustrated due to its dark and muted visual presentation. Unlike most films that take advantage of high dynamic range and extended colour gamuts on 4K discs, this release features an HDR version where bright areas do not pop and shadows in dark scenes appear grey rather than deep black. Testing by YouTube channels HDTVTest and Shane Lee revealed that the maximum HDR brightness across the disc reaches only 97 to 110 nits, with colours falling within the standard Rec.709 gamut rather than wider gamuts like DCI-P3 or BT.2020. This technical reality contrasts sharply with modern television displays capable of achieving peak brightness levels of thousands of nits. When questioned about the underwhelming technical metrics, the film's senior digital colorist, Kostas Theodosiou, confirmed that the appearance was a deliberate creative decision. He stated that director Christopher Nolan and director of photography Hoyte van Hoytema personally supervised the HDR mastering to ensure the images looked correct according to their artistic vision rather than maximising brightness. Furthermore, the home release differs from the theatrical version by using a 16:9 aspect ratio and relying on static HDR10 metadata instead of Dolby Vision. While viewers may choose to adjust their television settings or use dynamic tone mapping to improve visibility, the distinctive look is precisely what the filmmakers intended for the home viewing experience."
-      },
-      {
-        "title": "AWS Quick is now available in the South America (São Paulo) Region",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
+        "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
         "source": "AWS What's New",
-        "published_at": "2026-12-10T19:57:00.000Z",
-        "excerpt": "Amazon Web Services has announced the availability of AWS Quick in the South America (São Paulo) Region. Business teams operating in this region can now access chat functionality, research tools, agents, and collaborative spaces in addition to pre-existing dashboard features. The service enables users to ask questions regarding enterprise data and connected applications, and subsequently transform the generated answers into documents, presentations, and spreadsheets. Furthermore, individuals can conduct research backed by cited sources, construct custom agents, and share knowledge bases, agents, and dashboards with colleagues. Practical applications include requesting Quick to compare quarterly spending against financial plans while incorporating context from emails to draft shareable summaries. The platform integrates with various business applications and internal knowledge bases via built-in connectors, while consolidating pending approvals into a single activity feed. Administrators retain control over access permissions and governance protocols, which encompass encryption supported by customer-managed keys. Detailed information regarding regional availability can be found within the AWS Quick User Guide and the official product page."
+        "published_at": "2026-12-16T23:00:00.000Z",
+        "excerpt": "AWS Identity and Access Management has launched Cross Organization Delegation and Access, a new feature designed to help AWS Partners, Managed Service Providers, and central IT teams securely manage multiple customer accounts at scale. Previously, service providers were required to manually set up IAM roles in each individual account. With the new feature, providers can request access once, while customers retain control by approving what is shared and determining the duration of that access. The capability facilitates day-to-day administrative tasks, such as monitoring, security management, patching, and incident response, across every managed account. Service providers can request access to a single account, an organizational unit, or an entire organisation, allowing customers to review every requested permission and end date on a single page before CODA deploys the necessary IAM roles. Individual engineers and automated agents are provisioned with short-lived credentials linked to their specific identities via the CODA console or API. Both the service provider and the customer can track who accessed resources and when, while customer AWS CloudTrail logs record the provider, delegation details, and the specific person or agent for every session. Furthermore, customers retain the ability to revoke access directly from their own console at any moment. CODA operates as an opt-in service and incurs no additional charge for customers with Business Support+, Enterprise Support, Unified Operations, or Partner-Led Support. Interested users can gain access by contacting AWS Support, and the feature is currently available across all commercial AWS Regions except opt-in Regions."
       },
       {
-        "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+        "source": "TechCrunch",
+        "published_at": "2026-12-16T22:01:11.000Z",
+        "excerpt": "Google has announced the launch of Titanium, its first dedicated cybersecurity frontier model, initially made available to a small group of partner organisations. The model is engineered to handle seven specific areas of security work, including vulnerability discovery, exploitation, penetration testing, bug patching, malware reverse engineering, security operations assistance, and artificial intelligence red teaming. According to the company, five cybersecurity researchers and research groups used the model to uncover more than 100 zero-day vulnerabilities in critical internet systems within 48 hours. Google stated that Titanium outperforms rival offerings from OpenAI and Anthropic on prominent security benchmarks such as WebExploitBench, SRE Bench, and SEC-bench Pro. The release follows the late October introduction of Gemini 4 Carbon, a general frontier model that also featured enhanced cyber capabilities. Alongside the launch, Google has expanded its Fairwind partner programme by introducing a new tier called Fairwind Beacon, which focuses on critical infrastructure defence and specialised security testing. Participation in the Beacon tier is strictly limited to selected government entities, red team specialists, and infrastructure operators. Titanium enters a competitive market that already includes specialised cyber models from competing artificial intelligence firms. Generative artificial intelligence continues to see notable commercial success within the cybersecurity sector as organisations attempt to counter an evolving threat landscape involving automated hacking tools."
+      },
+      {
+        "title": "Amazon Aurora DSQL now supports savepoints",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
         "source": "AWS What's New",
-        "published_at": "2026-12-10T19:52:00.000Z",
-        "excerpt": "Amazon Web Services has announced the availability of AWS Quick in the Asia Pacific (Mumbai) Region, expanding its functionality beyond the dashboards previously accessible to local business teams. Users in this region can now utilise chat, research tools, agents, and spaces to streamline their workflows. The service allows business users to ask questions across internal data and connected applications, transforming the generated answers into documents, presentations, and spreadsheets. Additionally, users can conduct research supported by cited sources, construct custom agents, and share knowledge, agents, and dashboards across their teams. For instance, teams can query Quick to compare current quarterly spending against established plans, integrate context from emails, and automatically draft summaries for distribution. AWS Quick integrates with various business applications and knowledge bases via built-in connectors, while also centralising pending approvals into a single activity feed. Administrators retain control over access management and governance protocols, which include data encryption supported by customer-managed keys. Further information regarding regional availability can be found in the AWS Quick User Guide and the official product page."
+        "published_at": "2026-12-16T21:55:00.000Z",
+        "excerpt": "Amazon Aurora DSQL now provides support for savepoints through the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands. This new capability enables users to undo specific parts of a transaction or recover from an error without needing to restart the entire transaction. A savepoint functions by marking a distinct point inside an ongoing transaction. If a subsequent statement encounters a failure, such as a unique key violation, executing a rollback to the savepoint will undo only the statements that executed after that mark, allowing the transaction to continue from that established point. Users are able to define multiple savepoints within a single transaction. Additionally, developers can release a savepoint to permanently retain its associated changes or roll back to the exact same savepoint multiple times if required. These savepoints are now accessible in all AWS Regions where Aurora DSQL is currently available. The feature is provided to users at no additional cost. Further information and guidance on implementing these commands can be found within the dedicated Aurora DSQL User Guide."
       },
       {
-        "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-        "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-        "source": "Ars Technica",
-        "published_at": "2026-12-10T19:48:22.000Z",
-        "excerpt": "Amazon plans to enter the mobile artificial intelligence gadgets space next year, according to Panos Panay, the senior vice president of devices and services. Speaking on a podcast, Panay stated that the company is developing a range of new devices featuring different form factors to bring advanced reasoning and agentic capabilities from the home into the pocket. While he did not specify the exact types of hardware being explored, he noted that smart glasses remain a possibility because he appreciates the form factor. Bloomberg reported that Panay stopped short of confirming any plans to release a smartphone. The hardware expansion coincides with Amazon's efforts to monetise Alexa through Alexa+, a subscription-based generative artificial intelligence version of the voice assistant. Panay observed that users currently interact with Alexa significantly more when using Alexa+, leading to increased shopping frequency and higher order values. However, expanding into mobile devices presents challenges as hardware vendors work to prove the tangible benefits of artificial intelligence. Market research indicates that many consumers remain sceptical about integrating artificial intelligence into their daily lives, citing reasons such as a lack of need and privacy concerns. Furthermore, broader public opinion surveys show that a notable percentage of adults expect artificial intelligence to have a negative impact on society and on them personally over the coming decades."
+        "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+        "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+        "source": "TechCrunch",
+        "published_at": "2026-12-16T20:40:08.000Z",
+        "excerpt": "UC Berkeley astronomy professor Joshua Bloom has launched a startup named Valency to help academics protect, publish, and disseminate their research in the era of artificial intelligence. The platform aims to serve as a reimagined, LLM-era alternative to arXiv, functioning as a neutral hub that is not owned by major AI labs. Valency provides researchers with a permanent digital object identifier for citations without charging the thousands of dollars in fees typically required by major peer-reviewed journals. Instead, the startup generates revenue by selling enterprise versions to large research and development organisations, offering features like zero data retention and private literature searches. The public site remains accessible to AI search through the Model Context Protocol and offers a free preliminary AI review of submitted papers using models such as Claude, ChatGPT, and Gemini. Paid tiers include additional controls to prevent work from being shared with proprietary AI labs, while the platform maintains a permanent publishing record that prevents authors from simply deleting repositories. Valency is intended to augment rather than replace arXiv, offering an alternative channel at a time when arXiv has instituted submission limits due to an influx of AI-generated papers. Valency officially launched at the American Geophysical Union conference after raising a 6.2 million dollar seed round from venture firms including House Fund and Javelin, alongside several prominent angel investors."
       },
       {
-        "title": "AWS Quick is now available in the Europe (Paris) Region",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
+        "title": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
         "source": "AWS What's New",
-        "published_at": "2026-12-10T19:46:00.000Z",
-        "excerpt": "Amazon Web Services has announced the availability of AWS Quick in the Europe (Paris) Region. Business teams operating in this region now have access to a suite of features including chat, research capabilities, artificial intelligence agents, and collaborative spaces, supplementing the dashboards that were previously deployed there. Users can query data across their business repositories and connected applications, transforming the generated answers into documents, presentations, and spreadsheets. The service also enables users to conduct research backed by cited sources, construct custom agents, and share knowledge, agents, and dashboards across teams. For instance, workers can ask the tool to evaluate current quarterly spending against established budgets, incorporate context from emails, and produce a draft summary for colleagues. Connectivity to external business applications and knowledge bases is facilitated via built-in connectors, while an activity feed consolidates pending approvals into a single location. Furthermore, administrators are provided with tools to oversee access controls and governance, which includes data encryption supported by customer-managed keys. Further details regarding regional availability can be found within the AWS Quick User Guide and the official product page."
+        "published_at": "2026-12-16T19:00:00.000Z",
+        "excerpt": "Amazon WorkSpaces Applications has introduced a new feature called WorkSpaces network optimization, designed to enhance streaming responsiveness and stability for users located far from the AWS Region hosting their fleets. When enabled, this feature directs users' streaming traffic into the AWS global network at a nearby entry point rather than routing it entirely across the public internet. This process aims to significantly reduce lag and stuttering for individuals connecting over long distances. During transit, traffic may be routed through other AWS Regions that are closer to the user, including commercial and opt-in Regions that the customer has not specifically selected. Security measures ensure that any session traffic processed in these intermediate Regions is handled solely in memory without storing session content. The optimisation capability is disabled by default upon setup. System administrators can activate the feature manually for individual stacks by adjusting the streaming experience settings within the console. The service is currently available across all commercial AWS Regions where WorkSpaces Applications receives support. Administrators can begin using the functionality immediately by accessing the WorkSpaces Applications console and updating their configuration settings. Further details regarding the implementation and usage of the feature are available through the official Amazon WorkSpaces Applications documentation."
       }
     ]
   },
   "geo": [
     {
-      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "published_at": "2026-12-10T21:51:00.000Z",
-      "excerpt": "Former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as Israel's prime minister after his fragile minority government won a confidence vote in parliament. Eisenkot and his coalition of right-wing, ultra-Orthodox, centrist and left-wing parties secured 58 votes in the Knesset, falling short of an outright majority of 61. The 66-year-old becomes Israel's first Mizrahi prime minister and vowed to heal societal divisions following an inconclusive general election. In a combative response, outgoing prime minister Netanyahu defended his record and branded the new administration a government of fraud and lies. Eisenkot stated that his government aims to close the chapter of the October 7 attacks and address security failures through a state commission of inquiry. His administration is expected to crack down on extremist settler violence in the West Bank, show flexibility on post-war Gaza peace plans, and implement US President Donald Trump's 20-point peace plan. The new prime minister also pledged to mend frayed ties with international allies and reach out to Israel's Arab citizens. Meanwhile, Netanyahu and his far-right partners have promised to lead a daily struggle to bring down the new left-wing government. World leaders, including UK Prime Minister Andy Burnham and French President Macron, offered their congratulations and expressed hope for regional peace and strengthened diplomatic relations.",
+      "published_at": "2026-12-17T11:20:14.000Z",
+      "excerpt": "The Philippine Senate has voted to convict Vice-President Sara Duterte of amassing unexplained wealth, resulting in her ouster and a ban from holding public office. The verdict from the impeachment court deals a major blow to her anticipated run for the presidency in 2028, where she had been considered the frontrunner. Duterte, who did not attend the hearing, faces no appeal process under Philippine law. Fifteen of the twenty senators present voted guilty, satisfying the two-thirds threshold required for conviction, while four voted not guilty and one abstained. Four other senators who are Duterte allies were unable to vote due to detention, overseas medical leave, or being barred. Prosecutors argued that Duterte failed to properly declare her net worth over a four-year period, establishing a clear pattern of behaviour rather than an honest mistake. Conversely, allied senators who voted not guilty maintained that a conviction would undermine the democratic will of the thirty-two million citizens who voted for her in 2022. Under the country's legal framework, a vice-presidential vacancy is typically filled by a presidential nominee who must then be confirmed by both chambers of Congress. President Ferdinand Marcos noted that concluding the trial would allow the government to refocus on governance following a period defined by a political power struggle between the Marcos and Duterte factions.",
       "also_covered_by": [
-        "Al Jazeera English",
         "Deutsche Welle – Top",
         "France 24 – English"
       ],
-      "sources_count": 4
+      "sources_count": 3
     },
     {
-      "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
-      "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
-      "source": "The Guardian – World",
-      "published_at": "2026-12-10T22:28:35.000Z",
-      "excerpt": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national ruptu…",
-      "also_covered_by": [
-        "Al Jazeera English"
-      ],
-      "sources_count": 2
-    },
-    {
-      "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
-      "link": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle – Top",
-      "published_at": "2026-12-10T22:02:00.000Z",
-      "excerpt": "The Israeli parliament has voted in favour of a coalition government headed by Gadi Eisenkot, replacing Benjamin Netanyahu as prime minister. During Thursday's session, 58 lawmakers voted for the coalition, 50 voted against, and 11 abstained, allowing Eisenkot to form a government despite falling short of an overall majority. Netanyahu and his supporters left the chamber before Eisenkot was officially sworn in as the country's 15th prime minister. Supporters of the new leader subsequently celebrated in the streets of Tel Aviv, while Netanyahu vowed fierce opposition to the administration. Eisenkot assembled his coalition from across the political spectrum, including the ultra-Orthodox United Torah Judaism party. The 66-year-old former head of the Israel Defense Forces pledged to continue ongoing military campaigns while cracking down on settler violence in the occupied West Bank. He also promised an official inquiry into the security failures surrounding the October 7, 2023 attacks and announced plans to address military service exemptions. International leaders, including US President Donald Trump and European officials, offered their congratulations following the transition of power.",
+      "title": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published_at": "2026-12-17T13:07:40.000Z",
+      "excerpt": "Renowned Brazilian Indigenous leader Chief Raoni has been laid to rest in his ancestral village located within the Amazon rainforest. He passed away on Monday at the age of 94, following a life dedicated to advocacy. During his lifetime, he spent five decades fighting tirelessly for Indigenous rights across the region. In addition to defending the rights of native communities, his lifelong mission focused heavily on the protection and preservation of the Amazon forest. His death marks the end of an era for the global environmental and Indigenous rights movements. Family members, community members and supporters gathered in the rainforest to honour his memory and farewell his remains. The ceremony",
       "also_covered_by": [
         "France 24 – English"
       ],
       "sources_count": 2
     },
     {
-      "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
-      "link": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz",
-      "source": "The Guardian – World",
-      "published_at": "2026-12-10T17:22:57.000Z",
-      "excerpt": "Ulrich Siegmund, the newly elected far-right leader of Saxony-Anhalt, attended a meeting of Germany’s 16 state premiers in Berlin on Thursday, marking the first time the Alternative für Deutschland has participated in the federal policy gathering. Chancellor Friedrich Merz called the meeting, encountering Siegmund for the first time and intending to shake his hand, while protesters gathered outside the Chancellery to demonstrate against Siegmund’s plans. State leaders remained divided on how to interact with Siegmund, with some declaring an outright boycott and others refusing to rule out working with him. Merz defended the continued existence of the firewall strategy against cooperating with the AfD during a Bundestag session, insisting that anyone working with the party had no place in his Christian Democratic Union. Former chancellor Angela Merkel stated that it could not be ruled out that CDU MPs helped vote Siegmund into office, describing his election as a historic turning point and a very bitter day. Reports also emerged that the Centre for Political Beauty approached men’s national football team coach Jürgen Klopp in an attempt to block Siegmund’s victory by motivating CDU members. Meanwhile, Manuela Schwesig announced her run for the leadership of the Social Democratic Party and joined a group of ten state leaders calling for an examination of legal steps to ban the AfD. Activists urged leaders not to treat Siegmund with normality or allow a handshake and joint photograph at the Chancellery.",
+      "title": "France honors Holocaust survivor, amid row over far right attendees",
+      "link": "https://www.dw.com/en/france-honors-holocaust-survivor-amid-row-over-far-right-attendees/a-80250799?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle – Top",
+      "published_at": "2026-12-17T12:04:00.000Z",
+      "excerpt": "French President Emmanuel Macron led a national tribute in Paris to Holocaust survivor Ginette Kolinka, who died last week at the age of 101. Kolinka survived the Auschwitz-Birkenau Nazi death camp and spent much of her later life educating the public about the horrors she witnessed. Controversy surrounded the public event because members of the far-right National Rally party insisted on attending, despite having a history steeped in antisemitism. This stance directly opposed the wishes of Kolinka's family, who previously stated that the party's presence would be an outrage to her memory. Consequently, Kolinka's grandson Roman announced that he would boycott the ceremony, stating that it would have been more dignified for the party to respect her wishes. Macron had previously commented that while the party had the right to attend, a sense of decency should have caused them to reflect on their participation. The National Rally party has grown in popularity during recent election cycles, positioning Marine Le Pen as a strong contender for the upcoming presidential election. However, the party continues to battle its historical and current reputation regarding antisemitism, including past remarks by founder Jean-Marie Le Pen and recent allegations against current leader Jordan Bardella. During the tribute, Macron criticised the legacy of the elder Le Pen and those who sought to trivialise the atrocities of the Nazi extermination camps.",
       "also_covered_by": [
-        "Al Jazeera English"
+        "France 24 – English"
       ],
       "sources_count": 2
     },
     {
-      "title": "Putin takes questions on Ukraine war at annual press conference and phone-in",
-      "link": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
+      "title": "With time running out, UN Security Council fails to break deadlock over UN chief",
+      "link": "https://www.france24.com/en/video/20261217-with-time-running-out-un-security-council-fails-to-break-deadlock-over-un-chief",
       "source": "France 24 – English",
-      "published_at": "2026-12-10T16:00:55.000Z",
-      "excerpt": "President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine,…",
+      "published_at": "2026-12-17T10:50:36.000Z",
+      "excerpt": "The UN Security Council failed on Wednesday to agree a candidate to lead the UN, with the result of an 11th informal poll showing no agreement between major powers just two weeks before Secretary-Gen…",
       "also_covered_by": [
-        "NPR – World"
+        "Deutsche Welle – Top"
+      ],
+      "sources_count": 2
+    },
+    {
+      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+      "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+      "source": "The Guardian – World",
+      "published_at": "2026-12-17T10:38:15.000Z",
+      "excerpt": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Dutert…",
+      "also_covered_by": [
+        "Al Jazeera English"
       ],
       "sources_count": 2
     }
   ],
   "invest": [
     {
-      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-      "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+      "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+      "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+      "source": "CNBC – Top News",
+      "published_at": "2026-12-17T13:06:02.000Z",
+      "excerpt": "Lenders are becoming increasingly cautious about financing the global data centre build-out and its associated debt load, raising the bar for projects they are willing to fund. Morgan Stanley estimates that credit markets could finance more than half of the roughly 3.8 trillion dollars in projected hyperscaler spending between 2026 and 2028. Analysts from S&P Global Ratings note that Wall Street is questioning companies' ability to generate sufficient cash to justify the massive scale of capital deployment. This shift has made investors more selective, leading to rising borrowing costs and widening spreads on credit default swaps for AI hyperscalers. Consequently, the cost of project financing has increased, with several asset-backed securities and debt packages pricing significantly higher than in previous quarters. These financing challenges have already caused some firms to delay initial public offerings or scale back private debt sales. To navigate the changing environment, companies and customers are adapting through alternative arrangements such as customer prepayments, extended payment terms, and direct coverage of interest costs. Furthermore, lenders are demanding stricter controls, including holding loan proceeds in escrow until specific conditions regarding chip installation and site readiness are met. While demand for artificial intelligence remains strong"
+    },
+    {
+      "title": "Bank of England holds interest rates at 4%, but hints at rate rise in February – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+      "source": "The Guardian – Business",
+      "published_at": "2026-12-17T13:04:59.000Z",
+      "excerpt": "Bank of England policymakers voted 5-4 to leave rates on hold, in a ‘knife-edge’ decision Bank of England leaves interest rates on hold at 4% Andy Burnham’s pledge to cap train ticket prices has hit…"
+    },
+    {
+      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC – Business",
+      "published_at": "2026-12-17T12:20:07.000Z",
+      "excerpt": "Policymakers at the Bank of England have held UK interest rates at 4% following a split vote among members of the Monetary Policy Committee. The benchmark rate ends 2026 higher than it started after global inflation was pushed up by economic fallout from the conflict involving the US, Israel and Iran. This global conflict has increased energy and fuel costs, leading the Bank to predict that inflation could peak at around 4% next year. The base rate influences the costs of borrowing for mortgages, credit cards and loans, as well as the returns offered to savers by banks and building societies. While the vast majority of mortgage customers are on fixed-rate deals and are not immediately affected, about 500,000 homeowners have tracker mortgages where monthly repayments rise alongside the Bank rate. A further 500,000 homeowners on standard variable"
+    },
+    {
+      "title": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC – Business",
+      "published_at": "2026-12-17T12:18:37.000Z",
+      "excerpt": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices."
+    },
+    {
+      "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+      "link": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
       "source": "MarketWatch – Top Stories",
-      "published_at": "2026-12-10T21:39:00.000Z",
-      "excerpt": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline."
-    },
-    {
-      "title": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks.",
-      "link": "https://www.marketwatch.com/story/has-nvidia-reached-peak-negativity-wall-street-is-divided-as-10-q-lays-bare-the-mounting-risks-98d73d62?mod=mw_rss_topstories",
-      "source": "MarketWatch – Top Stories",
-      "published_at": "2026-12-10T21:24:00.000Z",
-      "excerpt": "Nvidia has released its delayed 10-Q filing, which includes a more expansive discussion of governance and regulatory risks facing the company. Wall Street analysts are currently divided on how manageable these mounting challenges will be for the technology firm going forward. The updated regulatory disclosures outline various potential hurdles that could impact future operations and market positioning. While some financial experts believe the newly highlighted risks are already priced into the stock and represent peak negativity, others caution that the compliance and oversight issues warrant greater concern. The expanded commentary provides a detailed look into the corporate governance factors currently under scrutiny by market observers. Nvidia continues to navigate a complex landscape of international regulations and competitive pressures as demand for its hardware remains high. The divergence in analyst opinions highlights the uncertainty surrounding the company's ability to maintain its recent trajectory amidst these newly articulated challenges. Investors are carefully weighing the disclosures in the filing to determine the long-term implications for the semiconductor giant."
-    },
-    {
-      "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-      "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-      "source": "CNBC – Top News",
-      "published_at": "2026-12-10T20:59:16.000Z",
-      "excerpt": "Wall Street is increasing its momentum in tokenized securities as major exchanges launch initiatives to integrate traditional stocks and exchange-traded funds onto blockchain infrastructure. Nasdaq announced plans to launch a trading venue named Latitude ATS alongside Nasdaq Equity Tokens, with both scheduled for release in the second quarter of 2027. Cboe Global Markets stated it is exploring options to bring its listed ETFs and stocks on-chain through a partnership with Ondo Finance to broaden international investor access. The push towards tokenisation aims to facilitate always-on markets, fractional ownership, quicker settlement, and improved utility of securities as collateral. Both Nasdaq and Cboe are adopting issuer-led models that ensure companies retain explicit control and approval over whether their assets are tokenised. This strategy contrasts with other ventures where target companies declined participation, highlighting ongoing industry debates regarding corporate governance over tokenised shares. Cboe noted that ETFs present an easier initial entry point for tokenisation compared to individual equities due to diversified exposure and fewer company-specific complications. Representatives from both exchanges emphasised that the transition will occur gradually through education and cooperation rather than an immediate market upheaval. While near-term growth is partially driven by offshore demand for exposure to United States equities, exchange executives stress that issuer consent remains a fundamental requirement for their initiatives."
-    },
-    {
-      "title": "Here's the inflation breakdown for November 2026 — in one chart",
-      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-      "source": "CNBC – Top News",
-      "published_at": "2026-12-10T19:05:08.000Z",
-      "excerpt": "The consumer price index decreased by 0.1% in November relative to October, marking the first negative monthly reading since June according to the Bureau of Labor Statistics. This monthly slowdown was largely driven by declining energy and gasoline prices, with gasoline falling nearly 9% and Brent crude dropping to around $90 per barrel. Despite the monthly decrease, the annual inflation rate remained unchanged at 3.7% in November. Consumers continued to face rising costs in several categories, including food, motor vehicle insurance, telephone services and electricity. Groceries recorded their highest monthly increase since April, while specific food items such as tomatoes, lettuce and instant coffee also saw notable price hikes. Economists noted that these persistent expenses could continue to strain household budgets and influence consumer sentiment. Meanwhile, the Federal Reserve raised its benchmark interest rate by a quarter percentage point on Wednesday and signalled further potential hikes. Analysts suggested that factors such as artificial intelligence infrastructure development and past high diesel prices will continue to exert upward pressure on inflation."
-    },
-    {
-      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-      "link": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-      "source": "CNBC – Top News",
-      "published_at": "2026-12-10T18:22:39.000Z",
-      "excerpt": "Buy now, pay later lender Affirm has received approval from the Federal Deposit Insurance Corporation for a deposit insurance application for a proposed Nevada-chartered industrial bank. The industrial bank charter permits Affirm to own an FDIC-insured bank while exempting the parent company from the consolidated Federal Reserve supervision applied to traditional bank holding companies. Affirm Bank is scheduled to begin operations in July 2027 during the company's fiscal year 2028 and will take deposits and originate loans. This development arrives alongside a projected record holiday shopping season for the buy now, pay later sector, with Adobe Analytics forecasting online holiday purchases financed through these services to exceed $21 billion in November and December. Meanwhile, the Federal Reserve raised its benchmark interest rate by a quarter percentage point to a range of four percent to four point twenty-five percent, signalling further increases for the following year. Affirm currently relies on bank partners and roughly two hundred capital markets investors to fund its lending through warehouse credit facilities, securitizations, and loan sales. Access to customer deposits will provide the company with a cheaper and more stable funding source to protect margins and offer competitive terms amid rising borrowing costs. Affirm shares have fallen about fifteen percent over the year despite continuous growth in transaction volume, gross merchandise volume, and revenue. Competitors are also utilising banking structures, as Swedish rival Klarna applied for a United States banking license and Block has operated its own industrial bank since 2021. Affirm chief executive Max Levchin stated that Affirm Bank represents a long-term investment, and the wholly owned subsidiary will be subject to federal and Nevada banking regulations. Operating the bank involves additional capital, liquidity, and compliance requirements, along with potential credit risk if Affirm retains more loans on its balance sheet, and the FDIC approval remains subject to specific conditions."
+      "published_at": "2026-12-17T12:15:00.000Z",
+      "excerpt": "What did Washington tell Nvidia before it cut off a chip customer in Singapore? Plus, why Wall Street is jittery about Micron’s earnings and the retirement mistake costing Americans more than a billi…"
     }
   ]
 }

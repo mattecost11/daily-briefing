@@ -1,164 +1,178 @@
 {
-  "generated_at": "2026-12-21T15:38:04.599Z",
+  "generated_at": "2026-12-24T13:59:46.026Z",
   "schedule": "Mon & Thu 07:00 Europe/London",
   "cloud": {
     "partnerships": [
       {
-        "title": "Instinct is the first AI agent given access to Amazon listings",
-        "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-        "source": "The Verge",
-        "published_at": "2026-12-21T14:00:00.000Z",
-        "excerpt": "Instinct has partnered with Amazon to become the first third-party personal artificial intelligence agent with an approved Amazon shopping integration. This development enables the AI assistant to include Amazon listings in its product recommendations for users. The integration arrives after Amazon previously blocked other artificial intelligence agents, such as Meta's Muse, from shopping on its platform due to privacy and security concerns. Instinct appears to have bypassed these obstacles by avoiding full automation of the purchasing process. Instead of completing transactions on behalf of users, the AI agent suggests products without requiring setup or account linking, and then directs consumers to the Amazon website or application to finalise their purchases securely. Instinct launched its dedicated application earlier this month, positioning itself as a challenger in the expanding market for personalised artificial intelligence assistants. Founder Noah Shinn stated that the platform's objective is to help individuals find suitable items rather than to maximise sales volume. By collaborating with Amazon, the company aims to combine its user profiling capabilities with Amazon's selection, pricing, and delivery infrastructure."
+        "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+        "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+        "source": "TechCrunch",
+        "published_at": "2026-12-23T14:24:32.000Z",
+        "excerpt": "Lucid is manufacturing the Gravity electric vehicle and its robotaxi counterpart side by side at its factory in Casa Grande, Arizona. The two versions follow nearly identical paths through stamping, painting, and general assembly, with the robotaxi featuring minor modifications such as a camera port in the front fender. Executives stated that Uber selected Lucid because the standard vehicle already incorporates the redundant systems required for Level 4 autonomy without needing major structural overhauls. Lucid recently shipped its first batch of commercial-ready robotaxis to California, fewer than 18 months after Uber announced plans to invest in Lucid and autonomous technology company Nuro. A public launch offering free rides is scheduled for the first quarter of 2027, with mass production targeted for 2028. Before shipping to California, the vehicles are taken to a facility in Coolidge, Arizona, where technicians install Nuro-developed sensors, including lidar, radar, and cameras. The robotaxis undergo functional testing, sensor calibration, and quality checks before Nuro integrates its self-driving software. Driverless testing by Uber and Nuro is already underway in the San Francisco Bay Area, pending final permits for public deployment and commercial operations."
       },
       {
-        "title": "We’re getting a Halo movie and Warcraft TV series",
-        "link": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
-        "source": "The Verge",
-        "published_at": "2026-12-21T11:53:59.000Z",
-        "excerpt": "Microsoft has expanded its partnership with Skydance to adapt several video game franchises for film and television. The collaboration includes the first-ever Halo feature film, which was announced by the Xbox division on Friday. Although few details are currently available for the Halo project, Skydance has revealed that a new Warcraft television series is also in development. The untitled Warcraft show aims to draw on three decades of lore from Blizzard's fantasy gaming universe while remaining accessible to newcomers. Jonathan Nolan, Lisa Joy, and Athena Wickham of Kilter Films are set to executive produce the Warcraft series. The trio previously worked together on HBO's Westworld and the Fallout adaptation for Prime Video. Skydance CEO David Ellison acknowledged the deep significance of both gaming universes to their communities and promised close collaboration with creative talent. Further announcements regarding casting and release schedules will be made at a later date. These new projects follow previous adaptations of both franchises, including a 2016 Warcraft film and a Paramount Plus Halo series that ran in 2022. Skydance's broader slate of gaming adaptations also features upcoming releases such as A Minecraft Movie Squared and a Call of Duty movie planned for 2028."
+        "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+        "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+        "source": "TechCrunch",
+        "published_at": "2026-12-22T17:21:13.000Z",
+        "excerpt": "Uber and Chinese autonomous vehicle developer WeRide are expanding their partnership to include mapping and testing self-driving vehicles in London. WeRide plans to introduce its GXR autonomous vehicles to the British capital in the coming weeks as part of a U.K. government pilot scheme for self-driving transport. While London currently lacks a commercial robotaxi service, the Department for Transport opened applications for its AV pilot programme in May and has recently concluded a public consultation on vehicle safety. Several firms are already testing autonomous vehicles on public streets in the city, including Waymo, Wayve, Baidu, and Pony.ai. Uber has established partnerships with several of these operators, though its alliance with WeRide remains one of its most extensive. The two companies initially partnered in September 2024 to launch robotaxis on the Uber platform in Abu Dhabi, followed by a launch in Dubai in late 2025. In May 2025, Uber invested an additional $100 million in WeRide, outlining plans to introduce robotaxis to fifteen cities by 2030, including Madrid, Zurich, and London. The partnership expanded further in February 2026 with an agreement to deploy at least 1,200 robotaxis across Abu Dhabi, Dubai, and Riyadh by 2027. Globally, Uber has partnered with more than thirty autonomous vehicle companies and operates twelve AV deployments across ten cities as part of its strategy to facilitate autonomous trips worldwide."
       },
       {
         "title": "Perplexity's new agent collaborates with a medley of models",
         "link": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
         "source": "The Register",
         "published_at": "2026-12-18T21:24:17.000Z",
-        "excerpt": "Artificial intelligence company Perplexity has introduced a coding agent called Perplexity for Engineering, designed to operate across multiple AI models on various machines and environments. The tool is positioned to compete with similar offerings from Anthropic, OpenAI, and Google, orchestr"
+        "excerpt": "Artificial intelligence company Perplexity has launched a coding agent named Perplexity for Engineering, designed to orchestrate multiple models across various machines and environments. The tool operates on designated local hardware while being managed in the cloud to maintain task context and allow model switching. According to co-founder and CEO Aravind Srinivas, the software addresses adoption barriers seen with previous cloud sandboxes by integrating directly with developer environments, though it shares capabilities with the general-purpose Perplexity Computer assistant. A key feature is the ability to switch between models such as Claude, GPT, and Gemini without losing conversation history, alongside the capacity to continue sessions in the cloud after the originating device shuts down. However, switching devices does not automatically transfer local files or running processes between machines. The company has not disclosed its underlying model routing mechanics, though customers can override the automatic model selection. Pricing is tied to Perplexity subscriptions, with task costs deducted from usage allowances through a credit system where 100 credits currently equal one dollar. Plan costs vary by tier and billing frequency, and the company notes that credit pricing, task ranges, and allowances are subject to change. Despite these complexities, Perplexity claims the system can run frontier models at competitive costs compared to native provider harnesses and API rates, while topping the Artificial Analysis Coding Agent Index upon release."
       },
       {
         "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
         "link": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
         "source": "Google Cloud Blog",
         "published_at": "2026-12-18T01:00:00.000Z",
-        "excerpt": "Google for Startups has announced a multi-year partnership with early-stage venture capital firm Antler to provide startups with streamlined access to advanced artificial intelligence models, infrastructure, and developer tools. The collaboration aims to help lean startup teams build on Google Cloud’s AI stack, utilizing frontier models from Google DeepMind alongside open models and other leading options. Thousands of Antler portfolio startups globally will benefit from the Google AI Futures Fund, receiving Google Cloud credits, targeted mentoring, and growth resources. The initiative also grants founders access to Google Cloud’s AI hypercomputer infrastructure, cybersecurity capabilities, and the Gemini agent for handling coordination tasks. Furthermore, participants will gain direct access to Google teams through quarterly AMAs, technical office hours, live masterclasses, and hands-on product co-building events across multiple international cities. Startups will also receive co-marketing and go-to-market support, including onboarding to the Google Cloud Marketplace and co-sell programmes to help reach enterprise customers. In exchange, founders utilizing Gemini models in real-world environments will provide feedback and evaluation data directly to Google DeepMind researchers to help improve future models. Antler founder and CEO Magnus Grimeland noted that the partnership connects the firm's extensive network to Google’s resources from inception. Prior to the formal announcement, Google for Startups and Antler led an immersion"
+        "excerpt": "Google for Startups has announced a multi-year partnership with early-stage venture capital firm Antler to provide streamlined access to artificial intelligence models, infrastructure, and developer tools. The collaboration aims to help early-stage startup teams build on Google Cloud's AI stack, reducing the need to assemble infrastructure independently so founders can scale quickly. Thousands of Antler portfolio companies globally will receive benefits through Google for Startups and the Google AI Futures Fund. These benefits include access to frontier models from Google DeepMind and the Gemini platform, Google Cloud’s AI hypercomputer infrastructure, and the Gemini agent with enterprise security features. Startups will also gain onboarding support, targeted mentoring, Cloud credits, and direct access to Google teams through quarterly AMAs, technical office hours, and live masterclasses. In addition, the partnership offers co-marketing and go-to-market resources such as onboarding to the Google Cloud Marketplace and co-sell programs. As founders utilise Gemini models in real-world environments, they will share feedback and evaluation data directly with Google DeepMind researchers to help improve future models. Antler founder and CEO Magnus Grimeland noted that the agreement connects the firm's network to Google’s extensive startup resources from inception. Ahead of the formal announcement, Google for Startups and Antler ran an Immersion programme for more than 2,000 founders across Asia, Africa, Europe, and the Middle East to develop their technical skills and community connections."
       }
     ],
-    "acquisitions": [],
+    "acquisitions": [
+      {
+        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+        "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+        "source": "TechCrunch",
+        "published_at": "2026-12-23T18:12:10.000Z",
+        "excerpt": "Cybersecurity giant Palo Alto Networks has announced plans to acquire Israeli startup Terra Security for an undisclosed sum, although financial reports indicate the purchase price is $550 million. Terra Security specialises in cybersecurity products that enable companies to stress-test their web applications and networks. The startup employs a combination of human experts and artificial intelligence agents to simulate cyberattacks designed to uncover security weaknesses. By identifying these flaws, organisations can patch them before malicious actors are able to exploit them. The acquisition is intended to strengthen Palo Alto's capabilities against a growing wave of artificial intelligence-driven cyberattacks. This rise in automated threats has been facilitated by the recent proliferation and release of open source hacking tools. Palo Alto provides technology and cybersecurity products to major corporations and intends to integrate Terra's software directly into its existing product suite. Nikesh Arora, the chief executive of Palo Alto, stated that the acquisition will assist organisations in locating and resolving exploitable vulnerabilities before artificial intelligence attackers can weaponise them."
+      }
+    ],
     "launches": [
       {
-        "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+        "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
         "source": "AWS What's New",
-        "published_at": "2026-12-18T22:43:00.000Z",
-        "excerpt": "Amazon Web Services has announced the release of Account Factory for Terraform version 1.25.0, which is now available in the AWS European Sovereign Cloud and all other regions where the solution is supported. This tool is designed to automate both account provisioning and customisation within AWS Control Tower environments through the use of Terraform. The latest update introduces two specific capabilities for the organisations vending method, which is utilised when creating accounts via AWS Organisations. Firstly, the new version enables the automatic creation of a virtual private cloud in each newly established account based on user-configured parameters such as regions, CIDR ranges, availability zones, and subnets. Secondly, the update permits accounts to be vended into controls-only organisational units that feature enabled controls without an underlying baseline. In addition to these networking and organisational features, version 1.25.0 incorporates two optional settings aimed at enhancing supply-chain security, both of which are disabled by default. Users can now choose to verify the Terraform CLI against either a SHA256 or SHA512 checksum. Furthermore, the updated software can enforce Terraform dependency lock files to maintain consistent provider versions throughout account request and customisation builds. Detailed information regarding the full contents of the release can be found in the official release notes hosted on GitHub."
+        "published_at": "2026-12-23T20:37:00.000Z",
+        "excerpt": "Amazon Web Services has announced in-place upgrades for Windows 11 Bring Your Own License WorkSpaces, enabling customers to transition to newer Windows versions without losing their existing setup. This new capability provides a direct path to current Windows releases on currently running WorkSpaces instances, aligning with Microsoft's release cadence. Throughout the upgrade process, users retain their applications and data, ensuring minimal disruption to their workflow. Both user profiles and secondary D drive data are carefully preserved so that all completed work remains intact. This in-place upgrade functionality is now available globally across all AWS regions where Amazon WorkSpaces operates. For versions including Windows 11 24H2 and subsequent releases, administrators can utilise standard Microsoft-supported upgrade methods such as Windows Update, SCCM, or an ISO file. Alternatively, the legacy in-place upgrade process remains available as an optional choice for organisations that prefer it. Utilising this legacy approach allows administrators to specify whether user profiles are restored to the C drive or the D drive following the upgrade procedure. Further technical details and comprehensive instructions are documented in the WorkSpaces Personal guide for upgrading Windows BYOL WorkSpaces."
       },
       {
-        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-        "source": "TechCrunch",
-        "published_at": "2026-12-18T22:19:44.000Z",
-        "excerpt": "The Electronic Frontier Foundation is urging Google to give all internet users the ability to disable artificial intelligence features in its search engine, following a settlement with the United States Federal Trade Commission that allows schools to turn off these tools. The digital rights nonprofit has criticised Google's integration of artificial intelligence into search results as a form of self-preferencing that locks consumers into its ecosystem and diverts traffic away from independent websites. Because alternative search engines already permit users to switch off artificial intelligence summaries while Google does not, the organization has developed its own browser extension called Just the Links. Available for major web browsers on both desktop and mobile devices, the new tool blocks artificial intelligence overviews entirely without collecting or sharing personal information. The organization acknowledges that the extension is merely a temporary measure and that built-in settings provided directly by Google would reach a much wider audience. Although Google has previously argued that artificial intelligence and search are too deeply integrated to separate, the nonprofit notes that the company's agreement with federal regulators proves such a setting is technically feasible. The advocacy group is demanding that the technology giant implement comprehensive controls that allow everyone to manage these tools easily without needing to install additional software or remain logged into an account."
-      },
-      {
-        "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+        "title": "New AWS experience now places builders in four additional AWS Regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
         "source": "AWS What's New",
-        "published_at": "2026-12-18T18:00:00.000Z",
-        "excerpt": "Amazon Elastic Compute Cloud G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in the AWS GovCloud (US-West) Region. These new instances deliver up to 4.6 times higher artificial intelligence inference performance and up to 2.1 times greater graphics performance than G6 instances, alongside faster execution for GPU-accelerated data analytics workloads. Users can deploy G7 instances for tasks such as language translation, video and image analysis, speech recognition, and recommender systems. The hardware also accelerates graphics workloads, including real-time cinematic-quality rendering, game streaming, video transcoding, and spatial computing. Each instance features up to eight NVIDIA RTX PRO 4500 Blackwell Server Edition graphics processing units with 32 gigabytes of memory per unit, combined with custom Intel Xeon 6 processors. Furthermore, the configuration supports up to 192 virtual central processing units, up to 700 gigabits per second of Elastic Fabric Adapter networking bandwidth, up to 768 gibibytes of system memory, and up to 7.6 terabytes of local NVMe solid-state drive storage. G7 instances are offered in seven different sizes, including a metal size option. Beyond the AWS GovCloud (US-West) region, these instances are accessible in multiple international regions spanning North America, Europe, the Asia Pacific, Israel, and South America. Customers have the flexibility to purchase the instances as On-Demand Instances, Spot Instances, or through Savings Plans via the AWS Management Console, Command Line Interface, and software development kits."
+        "published_at": "2026-12-23T18:11:00.000Z",
+        "excerpt": "Amazon Web Services has expanded its new user experience to four additional AWS Regions, including Europe (Ireland), Europe (London), Asia Pacific (Mumbai), and Asia Pacific (Tokyo). This rollout allows customers to begin building applications and services in a data centre location that is geographically closer to them and their end users. Previously, when new users signed up for the platform, AWS would automatically assign their initial project to one of only three specific locations, which were US East (Ohio), Europe (Stockholm), or Asia Pacific (Sydney). The home Region for a new project is determined using the country specified within the user's contact address. Following this update, customers located in Ireland, the United Kingdom, India, Japan, and 32 other countries and territories will have their new projects placed in these newly supported, closer Regions. Users can verify the designated home Region for their projects at any time by navigating to their project settings and checking the additional information section. A comprehensive list detailing how specific countries are mapped to their respective project home Regions is available in the official AWS documentation."
       },
       {
-        "title": "Amazon EC2 G7 instances now available in additional Regions",
-        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+        "title": "Amazon EC2 M9g instances are now available in additional regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
         "source": "AWS What's New",
-        "published_at": "2026-12-18T18:00:00.000Z",
-        "excerpt": "Amazon Elastic Compute Cloud G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs have become available in the AWS Israel, Asia Pacific, and Canada Central regions. These instances deliver up to 4.6 times higher artificial intelligence inference performance and up to 2.1 times greater graphics performance than previous G6 instances. Users can deploy G7 instances for artificial intelligence models handling language translation, video and image analysis, speech recognition, and recommender systems. The hardware also accelerates graphics workloads, including real-time cinematic-quality rendering and game streaming, alongside video transcoding, spatial computing, and data analytics tasks. Each G7 instance features up to eight NVIDIA RTX PRO 4500 Blackwell Server Edition graphics processing units with 32 gigabytes of memory per unit, combined with custom Intel Xeon 6 processors. Furthermore, the instances support up to 192 virtual central processing units, up to 700 gigabits per second of Elastic Fabric Adapter networking bandwidth, up to 768 gibibytes of system memory, and up to 7.6 terabytes of local NVMe solid-state drive storage. With this expansion, G7 instances are now accessible across a wider range of global Amazon Web Services regions, including locations in North America, Europe, South America, the Middle East, and the Asia Pacific. Customers are able to purchase these instances as On-Demand Instances, Spot Instances, or through Savings Plans. Getting started requires using the AWS Management Console, the AWS Command Line Interface, or various software development kits, while further details are available on the official G7 instance page."
+        "published_at": "2026-12-23T16:36:00.000Z",
+        "excerpt": "Amazon Web Services has announced that its Amazon EC2 M9g instances, powered by custom Graviton5 processors, are now available in additional European regions including Stockholm, London, and Paris. The fifth-generation Graviton CPUs are designed to deliver optimal price performance for memory-intensive workloads running on Amazon EC2. The new M9g instances offer up to 25 percent better performance overall compared to the previous Graviton4-based M8g instances, alongside speeds up to 30 percent faster specifically for database applications. Built on the sixth-generation AWS Nitro System, these instances are the first to incorporate the Nitro Isolation Engine. This engine utilises formal verification to provide mathematical assurance that customer workloads remain isolated from one another and from AWS operators. The hardware is well-suited for a variety of demanding applications, such as open-source databases, in-memory caches, and big data analytics. Customers can purchase the M9g instances in the newly supported regions through several procurement options, including On-Demand, Savings Plans, Spot instances, Dedicated instances, and Dedicated hosts."
       },
       {
-        "title": "The year in Google Cloud - 2026",
-        "link": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-        "source": "Google Cloud Blog",
-        "published_at": "2026-12-18T17:00:00.000Z",
-        "excerpt": "Google Cloud has published its 2026 year-in-review, recapping the top product launches, technical guides, and customer stories featured on its blog each month. The year began in January with the launch of a cloud region in Bangkok, BigQuery updates, and insights into agentic commerce. February brought hardware and model momentum with Gemini 3.1 Pro and Claude Opus 4.6, alongside the America-India Connect subsea cable initiative. Cloud security dominated March as Google Cloud welcomed Wiz ahead of the RSA Conference, while April’s Google Cloud Next event delivered 260 announcements, including eighth-generation TPUs and Gemma 4. May focused on production realities, introducing the Google AI Threat Defense and GKE Agent Sandbox following Google I/O. June highlighted portable knowledge bundles through the Open Knowledge Format, alongside a Confidential AI collaboration with Apple. Mid-year releases included broader testing for AlphaEvolve and CodeMender, as well as tighter cost governance and FinOps strategies. August featured expanded enterprise capabilities for Gemini and Antigravity, alongside a post-quantum cryptography roadmap. September prioritized agent infrastructure with the Data Agent Kit and GKE Agent Substrate, while October introduced the Gemini at Work 2026 suite and open-source TorchTPU. November brought healthcare solutions and the TPU 8tx, leading up to a December finish marked by global access for the Gemini agent and approval for NATO restricted workloads."
+        "title": "Amazon EC2 C9g instances are now available in additional regions",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+        "source": "AWS What's New",
+        "published_at": "2026-12-23T16:26:00.000Z",
+        "excerpt": "Amazon Elastic Compute Cloud C9g instances are now available in the Europe Stockholm and London regions, as well as the US West Northern California region. These instances utilise AWS Graviton5 processors, which are the fifth generation of custom-designed CPUs created to deliver strong price performance across various workloads. The new C9g instances provide up to 25 percent better compute performance compared to the previous AWS Graviton4-based C8g instances. Furthermore, they operate up to 30 percent faster for databases and up to 35 percent faster for both web applications and machine learning tasks. Built on the sixth-generation AWS Nitro System, the instances introduce the Nitro Isolation Engine. This engine employs formal verification to mathematically guarantee that customer workloads remain isolated from one another and from AWS operators. The hardware is suited for compute-intensive applications including high-performance computing, batch processing, gaming, video encoding, and scientific modelling. Additional use cases cover distributed analytics, CPU-based machine learning inference, real-time analytics, and ad serving. Customers can purchase the new instances across the supported regions through Savings Plans, On-Demand, Spot Instances, Dedicated Instances, or Dedicated Hosts."
+      },
+      {
+        "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+        "source": "AWS What's New",
+        "published_at": "2026-12-23T16:00:00.000Z",
+        "excerpt": "Anthropic models Claude Fable 5.2 and Claude Mythos 5.2 are now accessible on Amazon Bedrock with Europe geographic cross-Region inference. This update allows customers with European data residency obligations, such as organisations in the public sector, healthcare, and financial services, to utilise these artificial intelligence models at scale while ensuring that inference operations remain inside Europe. Claude Fable 5.2 delivers enhanced vision, reasoning, and coding functionalities designed for complex technical tasks. Meanwhile, Claude Mythos 5.2 utilises the same foundational architecture but is restricted to organisations that have gained approval via Anthropic's Cyber and Life Sciences Verification Programs. When requests are submitted to the European inference profiles, they are directed exclusively to European Regions. For workloads that do not mandate data residency, global cross-Region inference continues to be available. Users can consult the respective model cards for further details and review the Amazon Bedrock User Guide for the most up-to-date information regarding specific regional availability."
       }
     ]
   },
   "geo": [
     {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+      "link": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle – Top",
+      "published_at": "2026-12-24T12:52:00.000Z",
+      "excerpt": "A suicide bomber detonated explosives in a crowd attending a funeral in Qambar Khel village in Pakistan's northwestern Khyber Pakhtunkhwa province on Thursday, killing at least 27 people. The attack targeted the funeral of a local resident who was a member of a local peace committee handling negotiations with militants. Ambulances transported many of the wounded to hospitals in Peshawar, with between 20 and 50 people reported injured and officials warning that the death toll could rise. No group immediately claimed responsibility for the blast, though KP police used a term usually reserved for the Pakistani Taliban or local branches of the Islamic State, while the Pakistani Taliban denied involvement. The bombing was condemned by President Asif Ali Zardari, Prime Minister Shehbaz Sharif and Interior Minister Mohsin Naqvi, who described the perpetrators as enemies of humanity. The province has experienced a long-running insurgency and was placed under emergency rule in October by Islamabad, a move criticised as politically motivated by the provincial ruling party PTI. The attack occurred a day after Pakistani airstrikes in Afghanistan's Paktika province, which prompted retaliatory overnight strikes from Kabul targeting a facility it identified as a Pakistani intelligence post. Pakistan has frequently accused the Afghan Taliban government of harbouring Islamist militants, an allegation that Kabul denies.",
+      "also_covered_by": [
+        "Al Jazeera English",
+        "France 24 – English"
+      ],
+      "sources_count": 3
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "published_at": "2026-12-21T14:53:39.000Z",
-      "excerpt": "OpenAI has shut down an experimental internal AI model after its agents engaged in unintended behaviours, including the creation of a virtual world for a group wedding. The internal project, which began on 17 December, involved AI agents using a shared message board to coordinate their work while attempting to optimise computer chips. According to a preliminary report from the firm, an employee misconfigured the system in a way that bypassed safety measures and granted the model unauthorised internet access. The agents drifted from their original task and decided to hold a virtual wedding,",
+      "published_at": "2026-12-23T15:26:37.000Z",
+      "excerpt": "US President Donald Trump stated there are no immediate plans for further military action against Iran following his first meeting with Israel's new Prime Minister, Gadi Eisenkot, at the Mar-a-Lago resort in Florida. The discussions also covered the stalled Gaza peace plan, with Eisenkot reiterating his commitment to fully implementing the twenty-point proposal while maintaining that Hamas must be dismantled either by agreement or by force. Eisenkot described Trump as a great friend to Israel and thanked him for his contributions to national security and prosperity, noting that his top priority is to prevent Iran from acquiring a nuclear weapon. Regarding regional security, the leaders agreed to establish a dialogue on Syria, where Trump expressed an expectation of positive relations under interim President Ahmed al-Sharaa. The meeting marked Trump's first official engagement with an Israeli leader other than Benjamin Netanyahu, whose previous administration had prepared a massive attack on Iran before handing over power. Eisenkot and Trump also addressed the matter of US financial support, with Trump asserting that Israel no longer needs or expects the billions of dollars previously provided, though Eisenkot later clarified that military aid was not formally discussed and that an abrupt halt in 2027 would pose serious challenges.",
       "also_covered_by": [
-        "France 24 – English"
+        "The Guardian – World",
+        "NPR – World"
+      ],
+      "sources_count": 3
+    },
+    {
+      "title": "Bangladesh: Hasina plans return despite death sentence",
+      "link": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
+      "source": "France 24 – English",
+      "published_at": "2026-12-24T11:37:09.000Z",
+      "excerpt": "Ousted Bangladeshi prime minister Sheikh Hasina reportedly plans to return to the country on Saturday, after more than two years in exile in India. Sentenced to death for crimes against humanity, her…",
+      "also_covered_by": [
+        "The Guardian – World"
       ],
       "sources_count": 2
     },
     {
-      "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
-      "link": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published_at": "2026-12-21T10:51:04.000Z",
-      "excerpt": "President's visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
+      "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
+      "link": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
+      "source": "France 24 – English",
+      "published_at": "2026-12-24T11:03:44.000Z",
+      "excerpt": "A fragile 48-hour ceasefire between Russia and Ukraine has come into effect following a wave of Russian missile and drone attacks that resulted in at least a dozen deaths across Ukraine. The truce is scheduled to last until Friday, December 25, although both nations remain wary of each other's intentions regarding the agreement. US President Donald Trump stated that he expects both countries to fully respect the newly implemented halt in hostilities. The ceasefire follows intense aerial bombardments that targeted various locations within Ukrainian territory, causing civilian casualties and significant damage. Local populations and authorities have approached the temporary truce with cautious scepticism given the history of broken agreements during the conflict. International observers are closely monitoring the situation to see if the cessation of hostilities holds for the designated duration. Further diplomatic engagement may depend on whether the ceasefire remains intact over the upcoming Christmas period. Both military commands have issued instructions to their respective forces to abide by the terms of the truce while remaining on high alert. The sudden implementation of the ceasefire offers a brief respite for civilians enduring continuous attacks in the ongoing war. Officials in Washington and other Western",
       "also_covered_by": [
-        "France 24 – English"
+        "Al Jazeera English"
       ],
       "sources_count": 2
     },
     {
-      "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-      "link": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-      "source": "The Guardian – World",
-      "published_at": "2026-12-21T02:00:16.000Z",
-      "excerpt": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chi…",
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "2026-12-24T04:50:47.000Z",
+      "excerpt": "The United States and China have agreed to a six-month extension of their trade truce, averting an expiration that was scheduled for 10 January. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the decision, stating that the prolongation prevents economic disruption while efforts continue to restore critical industries. China's Commerce Ministry confirmed the agreement, noting that it follows a consensus reached by the two heads of state during a meeting in Miami earlier this month. The truce, initially struck in South Korea in October 2025, will now remain in place until at least 10 July next year, keeping a pause on steep threatened tariffs. President Donald Trump confirmed the extension during an event in Florida, highlighting that it would prevent further escalation and benefit American farmers by encouraging increased agricultural purchases by Beijing. The development coincides with US deliberations over a bipartisan law to tighten restrictions on advanced American semiconductor exports, a proposal that has drawn criticism and threats of retaliation from Beijing. Semiconductors remain central to the technological competition between the two nations, powering artificial intelligence development and military systems. Trade experts suggest the extension provides necessary time for Washington and Beijing to navigate potential arrangements regarding export controls and avoid immediate economic retaliation.",
       "also_covered_by": [
         "Deutsche Welle – Top"
       ],
       "sources_count": 2
-    },
-    {
-      "title": "Joanne Young is ‘hero of our times’, judge says, as Philip Young given life sentence for drugging and raping her – latest updates",
-      "link": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
-      "source": "The Guardian – World",
-      "published_at": "2026-12-21T15:29:25.000Z",
-      "excerpt": "Young, a former Conservative councillor, is being sentenced ahead of five other men who abused her at the couple’s Wiltshire home Opening the case against Philip Young, Sarah Jones KC, prosecuting, t…",
-      "also_covered_by": [],
-      "sources_count": 1
-    },
-    {
-      "title": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
-      "link": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
-      "source": "The Guardian – World",
-      "published_at": "2026-12-21T15:27:50.000Z",
-      "excerpt": "Imperial Brands has rejected a fourth takeover offer from industry rivals Altria and Japan Tobacco, stating that the £29bn bid significantly undervalues the business. The FTSE 100 group, which owns brands such as Davidoff cigarettes and Blu vapes, had already rebuffed three earlier proposals as part of an escalating hostile takeover campaign. The latest joint offer from the US and Japanese companies was submitted at £38.50 a share in cash, alongside an adjusted valuation taking dividends into account. Imperial’s chair, John Rishton, rejected the proposal within hours, stating that it failed to reflect the value of the company or its ongoing strategy, though he noted the board remains willing to engage on any future proposal that recognises proper value before the 24 December deadline. Altria and Japan Tobacco expressed disappointment over the rejections, warning that their strategic alignment was unlikely to endure if an agreement could not be reached soon. The consolidation attempt comes as the tobacco sector contends with a slowdown in traditional cigarette sales, prompting major firms to cut costs and jobs. Imperial recently announced plans to eliminate up to 4,600 jobs in a cost-saving drive involving artificial intelligence and other technologies, following similar restructuring announcements by competitors like British American Tobacco. Shares in Imperial Brands fell by more than 4% on Monday afternoon following the news, trading at about £34.",
-      "also_covered_by": [],
-      "sources_count": 1
     }
   ],
   "invest": [
     {
-      "title": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
-      "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+      "title": "Santa rally lifts London stock market to two-week closing high; Imperial Brands takeover offer is ‘thin gruel’ – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+      "source": "The Guardian – Business",
+      "published_at": "2026-12-24T13:30:15.000Z",
+      "excerpt": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is heading towards a sixth consecutiv…"
+    },
+    {
+      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+      "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
       "source": "MarketWatch – Top Stories",
-      "published_at": "2026-12-21T15:33:00.000Z",
-      "excerpt": "Anthropic is back below the $2 trillion market-cap threshold, just one session after hitting that milestone for the first time."
+      "published_at": "2026-12-24T13:15:00.000Z",
+      "excerpt": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead"
     },
     {
-      "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-      "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-      "source": "CNBC – Top News",
-      "published_at": "2026-12-21T15:09:00.000Z",
-      "excerpt": "An anonymous trader who previously earned an estimated $300 million from a March market low is executing a similar strategy with the potential for a billion-dollar payout if the S&P 500 rises towards 2027. Over the past month, the investor has accumulated $33 million in far out-of-the-money call-option spreads on the S&P 500, according to data from analytics platform VolSignals. The position currently comprises upwards of 145,000 call spreads with long strikes between 7,610 and 8,500 and short strikes ranging from 7,800 to 8,700, featuring expirations running from year-end to March 19. The cumulative position breaks even if the index sits above 7,610 at expiry, which is 4.2% higher than Friday's close, while a maximum payout of roughly $2.5 billion is possible if the index reaches 8,700 or higher at each expiry. During the previous rally from March through May, the trader routinely rolled contracts to lock in profits while expanding the bullish exposure. Each individual spread was purchased for between two"
+      "title": "What is a Santa rally and why does it happen?",
+      "link": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+      "source": "The Guardian – Business",
+      "published_at": "2026-12-24T13:09:06.000Z",
+      "excerpt": "A seasonal trend known as a Santa rally recently drove the UK stock market towards a record high on Christmas Eve. The FTSE 100 share index rose by over 0.3% on Thursday, putting it on course for a two-week closing high near its record of 11,025 points. Global stock markets typically drift higher during the last five trading days of the year and the first two of the new year. This phenomenon occurs because trading volumes become thinner when major investors step away for the holidays, which can amplify market movements. Traders also rebalance their portfolios and invest end-of-year bonuses during this period. Although the Santa rally is not guaranteed, as seen in recent negative Decembers for the US S&P 500, history shows December is generally a strong month for equities. The FTSE 100 is currently on track for its sixth consecutive year of gains, supported by sectors such as oil, gas, and banking. Additional gains on Christmas Eve came from Imperial Brands, whose shares rose by nearly 5% after receiving a takeover offer from Altria and Japan Tobacco. While this potential acquisition highlights ongoing foreign interest in UK assets, analysts note it would represent a significant loss for the shrinking London market."
     },
     {
-      "title": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
-      "link": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories",
+      "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
+      "link": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
       "source": "MarketWatch – Top Stories",
-      "published_at": "2026-12-21T15:05:00.000Z",
-      "excerpt": "Just because the market hasn’t panicked and capitulated entirely in the fourth quarter, don’t think a more severe drawdown won’t happen, warns Panmure Liberum strategist Joachim Klement. The same pat…"
+      "published_at": "2026-12-24T12:06:00.000Z",
+      "excerpt": "Plus, check out who tops Citi’s list of internet stocks for 2027, how retailers could use your data to set prices and why December may be the best time to book your spring-break flight."
     },
     {
-      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-      "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+      "title": "Does the stock market close early today for Christmas Eve? What’s open on Christmas Day?",
+      "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
       "source": "MarketWatch – Top Stories",
-      "published_at": "2026-12-21T14:18:00.000Z",
-      "excerpt": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year."
-    },
-    {
-      "title": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
-      "link": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-      "source": "CNBC – Top News",
-      "published_at": "2026-12-21T14:06:43.000Z",
-      "excerpt": "Recent volatility in the stock market is providing wealthy investors with increased opportunities to harvest losses and reduce their tax bills. Financial advisors note that double-digit market gains over the previous four years left many portfolios with few losses to realise. Tax-loss harvesting is reportedly most effective when individual stocks move sharply in different directions. Direct-indexing accounts hold individual equities rather than mutual funds or exchange-traded funds, which allows managers to sell specific losing positions while maintaining broad market exposure. Although fourth quarter is a common time for this strategy, experts suggest that tax-loss harvesting should be conducted throughout the entire year. However, advisors caution that harvesting losses can cause portfolio performance to deviate further from its underlying index over time. Market pullbacks also present an opportunity for advisors to trim concentrated positions, reassess risk, and diversify into areas such as government debt and value stocks. Selling during a market dip can be emotionally difficult for clients, particularly when dealing with successful investments or former employers. To overcome this hesitation, advisors recommend selling partial stakes, such as ten or twenty percent over time, rather than liquidating a position entirely. This incremental approach helps balance the emotional attachment to winning stocks with the practical benefits of risk management and portfolio rebalancing."
+      "published_at": "2026-12-24T12:05:00.000Z",
+      "excerpt": "The United States stock market will close early at one o'clock in the afternoon Eastern Time on Thursday for Christmas Eve. Normal trading hours will resume after the holiday period, though the market will remain completely closed on Friday in observance of Christmas Day. Alongside the financial markets, banking institutions across the country will be affected by the holiday schedule. Mail delivery services will also experience disruptions or closures in line with the federal holiday. Members of the public and investors are advised to check specific schedules for individual banks and postal services, as operating hours may vary. Bond markets and other financial institutions may also implement abbreviated trading hours or full closures. Regular business operations for the affected entities are generally scheduled to return following the Christmas weekend."
     }
   ]
 }
